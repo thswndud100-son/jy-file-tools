@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Converter — WebP ↔ PNG ↔ JPG, Free &amp; Private | JY File Tools</title>
+<meta name="description" content="Batch convert WebP, PNG and JPG in your browser with quality and resize controls and EXIF/GPS stripping. 100% on-device: zero upload, unlimited, no sign-up.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://file.jyplaygame.com/image-converter.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JY File Tools">
+<meta property="og:title" content="Image Converter — WebP ↔ PNG ↔ JPG, Free &amp; Private | JY File Tools">
+<meta property="og:description" content="Batch convert WebP, PNG and JPG in your browser with quality and resize controls and EXIF/GPS stripping. 100% on-device: zero upload, unlimited, no sign-up.">
+<meta property="og:url" content="https://file.jyplaygame.com/image-converter.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Image Converter — WebP ↔ PNG ↔ JPG, Free &amp; Private | JY File Tools">
+<meta name="twitter:description" content="Batch convert WebP, PNG and JPG in your browser with quality and resize controls and EXIF/GPS stripping. 100% on-device: zero upload, unlimited, no sign-up.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%232563eb'/%3E%3Cpath d='M19 15h17l9 9v25a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V18a3 3 0 0 1 3-3z' fill='%23fff'/%3E%3Cpath d='M36 15v9h9' fill='%23c9dafd'/%3E%3Cpath d='M24 32h16M24 39h11' stroke='%232563eb' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<script>try{if(localStorage.getItem('jyfile-lang')==='ko')document.documentElement.lang='ko';}catch(e){}</script>
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Image Format Converter",
+  "description": "Free on-device batch WebP, PNG and JPG converter with quality slider, resizing and EXIF/GPS stripping. Unlimited, no upload.",
+  "url": "https://file.jyplaygame.com/image-converter.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any (modern web browser)",
+  "browserRequirements": "Requires JavaScript. Runs fully in the browser.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "JYPLAYGAME"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://file.jyplaygame.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Image Converter",
+      "item": "https://file.jyplaygame.com/image-converter.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this image converter free and unlimited?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Convert as many images as you like, as often as you like. There is no sign-up, no watermark and no daily quota — the conversion runs on your own device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my images uploaded to a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Images are decoded and re-encoded with the HTML Canvas in your browser. The files never leave your device and are not stored anywhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which format should I choose — WebP, JPG or PNG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WebP gives the smallest files with good quality and works in all modern browsers. JPG is the most compatible choice for email, office documents and older apps. PNG is lossless and supports transparent backgrounds, but its files are larger."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does converting remove EXIF and GPS location data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, by default. Re-encoding an image through the canvas drops EXIF, GPS coordinates, camera model and other hidden metadata. If you leave the strip option unchecked and convert a JPEG to JPEG, the original EXIF block is copied into the new file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I resize images at the same time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Pick a maximum size (longest side) such as 1920 px or 1280 px, and every image larger than that is scaled down proportionally. Leave it on Original size to keep the exact dimensions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to animated GIFs or HEIC photos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GIF and other animated formats are flattened to their first frame when re-encoded as WebP, JPG or PNG. HEIC/HEIF photos should be converted first on the HEIC to JPG page, which has a dedicated HEIC decoder."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="JY File Tools home">
+      <span class="brand-mark" aria-hidden="true">JY</span>
+      <span>File Tools<small>by JYPLAYGAME · 100% on-device</small></span>
+    </a>
+    <div class="header-right">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="한국어로 전환">한국어</button>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation"><a href="./index.html" data-en="Home" data-ko="홈">Home</a><a href="./jpg-to-pdf.html" data-en="JPG → PDF" data-ko="JPG → PDF">JPG → PDF</a><a href="./pdf-to-jpg.html" data-en="PDF → JPG" data-ko="PDF → JPG">PDF → JPG</a><a href="./heic-to-jpg.html" data-en="HEIC → JPG" data-ko="HEIC → JPG">HEIC → JPG</a><a href="./image-converter.html" aria-current="page" data-en="Image converter" data-ko="이미지 변환">Image converter</a><a href="./screen-recorder.html" data-en="Screen recorder" data-ko="화면 녹화">Screen recorder</a></nav>
+  </div>
+</header>
+<main id="main" class="container tool-shell">
+  <div class="tool-head">
+    <div class="eyebrow"><span class="dot" aria-hidden="true"></span> <span class="i18n-en">100% on-device tool · zero upload</span><span class="i18n-ko">100% 온디바이스 도구 · 업로드 0</span></div>
+    <h1><span class="i18n-en">Image Converter — WebP ↔ PNG ↔ JPG, Free &amp; Private</span><span class="i18n-ko">이미지 변환기 — WebP ↔ PNG ↔ JPG, 무료 &amp; 비공개</span></h1>
+    <p class="lede"><span class="i18n-en">Batch convert WebP, PNG and JPG images in your browser with a quality slider, optional resizing and EXIF/GPS stripping. No upload, no sign-up, no limits.</span><span class="i18n-ko">WebP·PNG·JPG 이미지를 화질 슬라이더, 크기 조절, EXIF·GPS 제거 옵션과 함께 브라우저에서 일괄 변환합니다. 업로드·가입·제한 없음.</span></p>
+    <p class="trust-line">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-2.9 8.1-7 10-4.1-1.9-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      <span><strong data-en="Your files never leave your device — 0% server upload, no daily limits, no sign-up." data-ko="파일은 기기를 떠나지 않습니다 — 서버 업로드 0%, 일일 제한 없음, 가입 없음.">Your files never leave your device — 0% server upload, no daily limits, no sign-up.</strong></span>
+    </p>
+    <div class="meta-row">
+      <span class="pill ok" data-en="No upload" data-ko="업로드 없음">No upload</span>
+      <span class="pill ok" data-en="Unlimited &amp; free" data-ko="무제한 · 무료">Unlimited &amp; free</span>
+      <span class="pill ok" data-en="No sign-up" data-ko="가입 없음">No sign-up</span>
+      <span class="pill" data-en="Last reviewed: December 2026" data-ko="검토일: 2026년 12월">Last reviewed: December 2026</span>
+    </div>
+  </div>
+
+  <div class="tool-layout">
+    <section class="panel" aria-label="Tool controls">
+    <div class="panel-head">
+      <h2 data-en="1. Choose images" data-ko="1. 이미지 선택">1. Choose images</h2>
+      <span class="pill" id="fileCount">0</span>
+    </div>
+    <div class="dropzone" id="dropZone" tabindex="0" role="button" aria-label="Add images">
+      <div class="dz-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+      </div>
+      <div class="dz-title" data-en="Drop images here — or click to browse" data-ko="이미지를 여기로 끌어다 놓거나 클릭해 선택">Drop images here — or click to browse</div>
+      <p class="dz-sub" data-en="JPG · PNG · WebP · GIF · BMP · AVIF · batch &amp; unlimited" data-ko="JPG · PNG · WebP · GIF · BMP · AVIF · 일괄 &amp; 무제한">JPG · PNG · WebP · GIF · BMP · AVIF · batch &amp; unlimited</p>
+      <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/gif,image/bmp,image/avif,image/*" multiple>
+    </div>
+    <div class="file-list" id="fileList"></div>
+    <p class="note" id="emptyHint" data-en="Images stay in your browser memory only. Nothing is uploaded." data-ko="이미지는 브라우저 메모리에만 머뭅니다. 아무것도 업로드되지 않습니다.">Images stay in your browser memory only. Nothing is uploaded.</p>
+
+    <div class="divider"></div>
+    <div class="panel-head">
+      <h2 data-en="2. Conversion settings" data-ko="2. 변환 설정">2. Conversion settings</h2>
+    </div>
+    <div class="opt-grid">
+      <div class="field">
+        <label for="format" data-en="Convert to" data-ko="변환할 형식">Convert to</label>
+        <select id="format">
+          <option value="image/webp" selected data-en="WebP (smallest)" data-ko="WebP (가장 작음)">WebP (smallest)</option>
+          <option value="image/jpeg" data-en="JPG (universal)" data-ko="JPG (호환성 최고)">JPG (universal)</option>
+          <option value="image/png" data-en="PNG (lossless)" data-ko="PNG (무손실)">PNG (lossless)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="resize" data-en="Max size (longest side)" data-ko="최대 크기 (긴 변)">Max size (longest side)</label>
+        <select id="resize">
+          <option value="0" data-en="Original size" data-ko="원본 크기">Original size</option>
+          <option value="3840" data-en="3840 px (4K)" data-ko="3840 px (4K)">3840 px (4K)</option>
+          <option value="1920" data-en="1920 px (Full HD)" data-ko="1920 px (Full HD)">1920 px (Full HD)</option>
+          <option value="1280" data-en="1280 px (HD)" data-ko="1280 px (HD)">1280 px (HD)</option>
+          <option value="800" data-en="800 px (thumbnail)" data-ko="800 px (썸네일)">800 px (thumbnail)</option>
+          <option value="640" data-en="640 px (small)" data-ko="640 px (작게)">640 px (small)</option>
+        </select>
+      </div>
+      <div class="field" style="grid-column: 1 / -1" id="qualityField">
+        <label for="quality" data-en="Quality" data-ko="화질">Quality</label>
+        <div class="range-row">
+          <input type="range" id="quality" min="10" max="100" step="1" value="85">
+          <span class="range-val" id="qualityOut">85%</span>
+        </div>
+      </div>
+    </div>
+    <label class="check-row" for="stripMeta">
+      <input type="checkbox" id="stripMeta" checked>
+      <span><span data-en="Strip EXIF &amp; GPS metadata (recommended)" data-ko="EXIF·GPS 메타데이터 제거 (추천)">Strip EXIF &amp; GPS metadata (recommended)</span><br>
+      <span class="hint" style="font-weight:500" data-en="Re-encoding removes location and camera data. Uncheck to keep EXIF only for JPEG → JPG." data-ko="재인코딩 시 위치·카메라 정보가 제거됩니다. 끄면 JPEG → JPG에서만 EXIF를 유지합니다.">Re-encoding removes location and camera data. Uncheck to keep EXIF only for JPEG → JPG.</span></span>
+    </label>
+
+    <div class="actions-row">
+      <button class="btn btn-primary" id="convertBtn" type="button" disabled data-en="Convert images" data-ko="이미지 변환">Convert images</button>
+      <button class="btn btn-secondary" id="clearBtn" type="button" data-en="Clear all" data-ko="모두 지우기">Clear all</button>
+    </div>
+    <div class="progress" id="progress"><i></i></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    </section>
+    <section class="result-column" aria-label="Results">
+    <div class="result-hero">
+      <div class="label" data-en="Converted images" data-ko="변환된 이미지">Converted images</div>
+      <div class="big" id="resultTitle" data-en="No images yet" data-ko="아직 이미지 없음">No images yet</div>
+      <div class="sub" id="resultSub" data-en="Add images, pick a target format and press Convert. Everything runs locally." data-ko="이미지를 추가하고 대상 형식을 고른 뒤 변환을 누르세요. 모든 처리는 로컬에서 실행됩니다.">Add images, pick a target format and press Convert.</div>
+      <div class="actions-row">
+        <button class="btn btn-success" id="zipBtn" type="button" disabled data-en="Download all as ZIP" data-ko="ZIP으로 모두 다운로드">Download all as ZIP</button>
+      </div>
+    </div>
+    <div class="stat-grid">
+      <div class="stat"><div class="label" data-en="Converted" data-ko="변환됨">Converted</div><div class="value" id="statDone">0</div><div class="note" data-en="Images ready" data-ko="준비된 이미지">Images ready</div></div>
+      <div class="stat"><div class="label" data-en="Before → After" data-ko="변환 전 → 후">Before → After</div><div class="value" id="statSize" style="font-size:1rem">—</div><div class="note" data-en="Total file size" data-ko="전체 파일 크기">Total file size</div></div>
+      <div class="stat"><div class="label" data-en="Saved" data-ko="절감">Saved</div><div class="value" id="statSaved">—</div><div class="note" data-en="Compared with originals" data-ko="원본 대비">Compared with originals</div></div>
+    </div>
+    <div class="table-card">
+      <div class="table-head">
+        <div>
+          <h3 data-en="Converted files" data-ko="변환된 파일">Converted files</h3>
+          <p class="table-sub" data-en="Each card shows the size change. Download individually or as a ZIP archive." data-ko="각 카드에 크기 변화가 표시됩니다. 개별 또는 ZIP 아카이브로 다운로드하세요.">Each card shows the size change. Download individually or as a ZIP archive.</p>
+        </div>
+      </div>
+      <div class="result-grid" id="resultGrid">
+        <div class="empty-state" id="emptyResult" style="grid-column: 1 / -1" data-en="Converted images will appear here — your files never leave this device." data-ko="변환된 이미지가 여기에 나타납니다 — 파일은 기기를 떠나지 않습니다.">Converted images will appear here — your files never leave this device.</div>
+      </div>
+    </div>
+    </section>
+  </div>
+
+  <section class="guide">
+    <div class="guide-grid">
+      <article class="prose">
+        <div class="i18n-en"><h2>Batch image format conversion that stays on your device</h2>
+<p>WebP is great for websites but awkward to open in older office software. PNG screenshots are sharp but heavy. Phone photos arrive as huge JPGs when a 1920-pixel copy would upload ten times faster. The image converter lets you move a whole folder of images between WebP, PNG and JPG in one pass — picking the quality, resizing long edges, and stripping hidden metadata — without sending a single file to a server.</p>
+<h3>Step by step</h3>
+<ol>
+<li><strong>Add your images.</strong> Drop JPG, PNG, WebP, GIF, BMP or AVIF files onto the box, or click to browse. Add as many as you like.</li>
+<li><strong>Choose the target format.</strong> WebP is the best default for websites and messaging; JPG is the safe choice for documents and email; PNG is best when you need lossless quality or transparency.</li>
+<li><strong>Set quality and size.</strong> For WebP and JPG, drag the quality slider — 80–90% usually looks identical to the original while shrinking files dramatically. Optionally pick a maximum long edge such as 1920 px or 1280 px to downscale in the same pass.</li>
+<li><strong>Convert and download.</strong> Each card shows the before and after size. Download images one by one, or press Download all as ZIP for the whole batch.</li>
+</ol>
+<h3>Formats at a glance</h3>
+<p><strong>WebP</strong> uses modern compression and is typically 25–35% smaller than JPG at the same visual quality. <strong>JPG</strong> remains the universal format, though it has no transparency. <strong>PNG</strong> is lossless and keeps transparent backgrounds, ideal for logos, icons and screenshots. When converting a PNG with transparency to JPG, transparent areas are filled with white so the result looks clean instead of black.</p>
+<h3>Privacy and limitations</h3>
+<p>Canvas re-encoding removes EXIF data such as camera settings, timestamps and GPS coordinates by default — a simple way to protect location privacy before sharing photos. Animated GIFs are converted as their first frame. HEIC files need the dedicated HEIC to JPG converter. Very large images (over ~50 megapixels) may be slow on phones because everything is processed in device memory. All conversions keep the original aspect ratio — only the longest side is limited by your resize choice. A useful recipe: convert a folder of phone photos to WebP at 85% with a 1920 px limit; the batch is usually 70–90% smaller and still looks sharp on high-density screens.</p></div><div class="i18n-ko"><h2>기기를 벗어나지 않는 일괄 이미지 형식 변환</h2>
+<p>WebP는 웹사이트에는 좋지만 오래된 오피스 소프트웨어에서 열기 불편합니다. PNG 스크린샷은 선명하지만 무겁습니다. 휴대폰 사진은 1920픽셀 사본이면 열 배 빠르게 올라갈 텐데도 큰 JPG로 들어옵니다. 이 변환기는 서버에 파일을 보내지 않고, 한 번에 여러 이미지를 WebP·PNG·JPG 사이에서 화질·긴 변 크기 조절·숨은 메타데이터 제거까지 골라 바꿔 줍니다.</p>
+<h3>사용 순서</h3>
+<ol>
+<li><strong>이미지 추가.</strong> JPG, PNG, WebP, GIF, BMP, AVIF 파일을 상자에 끌어다 놓거나 클릭해 선택하세요. 원하는 만큼 추가할 수 있습니다.</li>
+<li><strong>대상 형식 선택.</strong> 웹사이트·메신저에는 WebP가 좋은 기본값이고, 문서·이메일에는 JPG가 안전합니다. 무손실이나 투명도가 필요하면 PNG를 고르세요.</li>
+<li><strong>화질·크기 설정.</strong> WebP·JPG는 화질 슬라이더를 조절하세요. 보통 80~90%면 원본과 구분하기 어려우면서 파일이 크게 줄어듭니다. 필요하면 1920 px, 1280 px 같은 최대 긴 변을 골라 같은 작업에서 축소할 수 있습니다.</li>
+<li><strong>변환·다운로드.</strong> 각 카드에 변환 전후 크기가 표시됩니다. 하나씩 내려받거나 'ZIP으로 모두 다운로드'로 전체 배치를 받으세요.</li>
+</ol>
+<h3>형식 한눈에 보기</h3>
+<p><strong>WebP</strong>는 최신 압축을 써서 같은 시각적 화질에서 보통 JPG보다 25~35% 작습니다. <strong>JPG</strong>는 여전히 어디서나 통하는 형식이지만 투명도를 지원하지 않습니다. <strong>PNG</strong>는 무손실이고 투명 배경을 유지해 로고, 아이콘, 스크린샷에 이상적입니다. 투명 PNG를 JPG로 바꿀 때는 투명 영역이 흰색으로 채워져 검게 보이지 않고 깔끔하게 나옵니다.</p>
+<h3>개인정보와 제한</h3>
+<p>캔버스 재인코딩은 기본적으로 카메라 설정, 시간, GPS 좌표 같은 EXIF 데이터를 제거하므로 사진을 공유하기 전 위치 정보를 보호하는 간단한 방법입니다. 움직이는 GIF는 첫 프레임만 변환됩니다. HEIC 파일은 전용 HEIC → JPG 변환기를 사용하세요. 5천만 화소가 넘는 아주 큰 이미지는 기기 메모리에서 처리하므로 휴대폰에서 느릴 수 있습니다. 모든 변환은 원본 가로세로 비율을 유지하며, 크기 조절 선택지에 따라 긴 변만 제한됩니다. 휴대폰 사진 폴더를 WebP 85%, 최대 1920 px로 바꾸면 보통 전체 용량이 70~90% 줄어들면서도 고밀도 화면에서 선명하게 보입니다.</p></div>
+        <h2 id="faq"><span class="i18n-en">Frequently asked questions</span><span class="i18n-ko">자주 묻는 질문</span></h2>
+        <div class="faq"><details><summary><span class="i18n-en">Is this image converter free and unlimited?</span><span class="i18n-ko">이 이미지 변환기는 무료이고 무제한인가요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Yes. Convert as many images as you like, as often as you like. There is no sign-up, no watermark and no daily quota — the conversion runs on your own device.</p></div><div class="i18n-ko"><p>네. 가입, 워터마크, 일일 할당량 없이 원하는 만큼 자주 변환할 수 있습니다. 변환은 기기에서 실행됩니다.</p></div></div></details><details><summary><span class="i18n-en">Are my images uploaded to a server?</span><span class="i18n-ko">이미지가 서버로 업로드되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>No. Images are decoded and re-encoded with the HTML Canvas in your browser. The files never leave your device and are not stored anywhere.</p></div><div class="i18n-ko"><p>아니요. 이미지는 브라우저의 HTML Canvas로 디코딩·재인코딩됩니다. 파일은 기기를 떠나지 않으며 어디에도 저장되지 않습니다.</p></div></div></details><details><summary><span class="i18n-en">Which format should I choose — WebP, JPG or PNG?</span><span class="i18n-ko">WebP, JPG, PNG 중 무엇을 골라야 하나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>WebP gives the smallest files with good quality and works in all modern browsers. JPG is the most compatible choice for email, office documents and older apps. PNG is lossless and supports transparent backgrounds, but its files are larger.</p></div><div class="i18n-ko"><p>WebP는 화질이 좋으면서 파일이 가장 작고 최신 브라우저 모두에서 동작합니다. JPG는 이메일, 오피스 문서, 구형 앱에 가장 호환성이 좋습니다. PNG는 무손실이며 투명 배경을 지원하지만 파일이 큽니다.</p></div></div></details><details><summary><span class="i18n-en">Does converting remove EXIF and GPS location data?</span><span class="i18n-ko">변환하면 EXIF와 GPS 위치 정보가 제거되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Yes, by default. Re-encoding an image through the canvas drops EXIF, GPS coordinates, camera model and other hidden metadata. If you leave the strip option unchecked and convert a JPEG to JPEG, the original EXIF block is copied into the new file.</p></div><div class="i18n-ko"><p>네, 기본으로 제거됩니다. 캔버스를 거쳐 재인코딩하면 EXIF, GPS 좌표, 카메라 모델 등 숨은 메타데이터가 사라집니다. 제거 옵션을 끄고 JPEG를 JPEG로 변환하면 원본 EXIF 블록이 새 파일에 복사됩니다.</p></div></div></details><details><summary><span class="i18n-en">Can I resize images at the same time?</span><span class="i18n-ko">변환하면서 크기도 줄일 수 있나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Yes. Pick a maximum size (longest side) such as 1920 px or 1280 px, and every image larger than that is scaled down proportionally. Leave it on Original size to keep the exact dimensions.</p></div><div class="i18n-ko"><p>네. 1920 px, 1280 px처럼 최대 크기(긴 변 기준)를 고르면 그보다 큰 이미지는 비율을 유지한 채 축소됩니다. 원본 크기를 고르면 정확한 픽셀 크기가 유지됩니다.</p></div></div></details><details><summary><span class="i18n-en">What happens to animated GIFs or HEIC photos?</span><span class="i18n-ko">움직이는 GIF나 HEIC 사진은 어떻게 되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>GIF and other animated formats are flattened to their first frame when re-encoded as WebP, JPG or PNG. HEIC/HEIF photos should be converted first on the HEIC to JPG page, which has a dedicated HEIC decoder.</p></div><div class="i18n-ko"><p>GIF 등 애니메이션 형식은 WebP·JPG·PNG로 재인코딩할 때 첫 프레임만 남습니다. HEIC/HEIF 사진은 전용 디코더가 있는 HEIC → JPG 페이지에서 먼저 변환하세요.</p></div></div></details></div>
+        <div class="disclaimer"><div class="i18n-en"><strong>Privacy note:</strong> This tool runs entirely in your browser. Files you select are read locally and are never uploaded, stored, or shared by JY File Tools. Close the tab to clear everything from memory.</div><div class="i18n-ko"><strong>개인정보 안내:</strong> 이 도구는 전적으로 브라우저에서 실행됩니다. 선택한 파일은 로컬에서만 읽히며 JY File Tools가 업로드·저장·공유하지 않습니다. 탭을 닫으면 메모리에서 모두 지워집니다.</div></div>
+      </article>
+      <aside class="guide-aside">
+        
+<div class="aside-card dark">
+  <h3 data-en="Re-encoded on your device" data-ko="기기에서 재인코딩">Re-encoded on your device</h3>
+  <p data-en="Every image is decoded and re-encoded by your browser's Canvas. No upload, no stored copy, no watermark." data-ko="모든 이미지는 브라우저 Canvas로 디코딩·재인코딩됩니다. 업로드, 보관, 워터마크가 없습니다."></p>
+</div>
+<div class="aside-card">
+  <h3 data-en="Quick picker" data-ko="빠른 선택">Quick picker</h3>
+  <ul>
+    <li data-en="Smaller files → WebP, 80–85%" data-ko="용량 줄이기 → WebP, 80–85%">Smaller files → WebP, 80–85%</li>
+    <li data-en="Maximum compatibility → JPG, 85–90%" data-ko="최대 호환성 → JPG, 85–90%">Maximum compatibility → JPG, 85–90%</li>
+    <li data-en="Transparency / lossless → PNG" data-ko="투명·무손실 → PNG">Transparency / lossless → PNG</li>
+  </ul>
+</div>
+<div class="aside-card">
+  <h3 data-en="Other tools" data-ko="다른 도구">Other tools</h3>
+  <ul>
+    <li><a href="./heic-to-jpg.html">HEIC to JPG</a></li>
+    <li><a href="./jpg-to-pdf.html">JPG to PDF</a></li>
+    <li><a href="./pdf-to-jpg.html">PDF to JPG</a></li>
+    <li><a href="./screen-recorder.html">Screen recorder</a></li>
+  </ul>
+</div>
+      </aside>
+    </div>
+  </section>
+</main>
+<script src="./vendor/jszip.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var files = [];
+  var results = [];
+  var busy = false;
+  var EXT = { 'image/webp': '.webp', 'image/jpeg': '.jpg', 'image/png': '.png' };
+
+  function setStatus(msg, cls) {
+    var el = $('status');
+    el.textContent = msg || '';
+    el.className = 'status' + (cls ? ' ' + cls : '');
+  }
+  function setProgress(p) {
+    var bar = $('progress');
+    if (p == null || p < 0) { bar.classList.remove('show'); return; }
+    bar.classList.add('show');
+    bar.firstElementChild.style.width = Math.max(0, Math.min(100, p)) + '%';
+  }
+  function clearResults() {
+    results.forEach(function (r) { try { URL.revokeObjectURL(r.url); } catch (e) {} });
+    results = [];
+    $('resultGrid').innerHTML = '';
+    var empty = document.createElement('div');
+    empty.className = 'empty-state';
+    empty.style.gridColumn = '1 / -1';
+    empty.textContent = T('Converted images will appear here — your files never leave this device.',
+      '변환된 이미지가 여기에 나타납니다 — 파일은 기기를 떠나지 않습니다.');
+    $('resultGrid').appendChild(empty);
+    $('zipBtn').disabled = true;
+    $('statDone').textContent = '0';
+    $('statSize').textContent = '—';
+    $('statSaved').textContent = '—';
+    $('resultTitle').textContent = T('No images yet', '아직 이미지 없음');
+    $('resultSub').textContent = T('Add images, pick a target format and press Convert. Everything runs locally.',
+      '이미지를 추가하고 대상 형식을 고른 뒤 변환을 누르세요. 모든 처리는 로컬에서 실행됩니다.');
+  }
+  function renderList() {
+    var list = $('fileList');
+    list.innerHTML = '';
+    $('fileCount').textContent = String(files.length);
+    $('convertBtn').disabled = files.length === 0 || busy;
+    $('emptyHint').style.display = files.length ? 'none' : '';
+    files.forEach(function (f, i) {
+      var row = document.createElement('div');
+      row.className = 'file-item';
+      row.style.cursor = 'default';
+      var img = document.createElement('img');
+      img.className = 'thumb';
+      img.alt = '';
+      img.src = f._url || (f._url = URL.createObjectURL(f));
+      var meta = document.createElement('div'); meta.className = 'f-meta';
+      var nm = document.createElement('div'); nm.className = 'f-name'; nm.textContent = f.name; nm.title = f.name;
+      var sz = document.createElement('div'); sz.className = 'f-size';
+      sz.textContent = JY.formatBytes(f.size) + ' · ' + (f.type || 'image').replace('image/', '').toUpperCase();
+      meta.appendChild(nm); meta.appendChild(sz);
+      var acts = document.createElement('div'); acts.className = 'f-actions';
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'icon-btn danger'; btn.textContent = '✕';
+      btn.setAttribute('aria-label', T('Remove', '삭제')); btn.dataset.idx = String(i);
+      acts.appendChild(btn);
+      row.appendChild(img); row.appendChild(meta); row.appendChild(acts);
+      list.appendChild(row);
+    });
+  }
+  function addFiles(fileList) {
+    if (busy) return;
+    var arr = Array.prototype.slice.call(fileList || []);
+    var ok = 0, heic = 0, other = 0;
+    arr.forEach(function (f) {
+      if (/\.(heic|heif)$/i.test(f.name) || /^image\/hei[cf]/i.test(f.type)) { heic++; return; }
+      if (/^image\//.test(f.type) || /\.(jpe?g|png|webp|gif|bmp|avif)$/i.test(f.name)) { files.push(f); ok++; }
+      else other++;
+    });
+    renderList(); clearResults();
+    if (heic) {
+      setStatus(T(heic + ' HEIC file(s) skipped — use the HEIC to JPG converter for those (linked in the sidebar).',
+        'HEIC 파일 ' + heic + '개는 건너뛰었습니다 — 사이드바의 HEIC → JPG 변환기를 사용하세요.'), 'err');
+    } else if (ok) {
+      setStatus(T(ok + ' image(s) ready' + (other ? ', skipped ' + other + ' non-image file(s)' : '') + ' — nothing was uploaded.',
+        '이미지 ' + ok + '개 준비됨' + (other ? ', 이미지가 아닌 파일 ' + other + '개 건너뜀' : '') + ' — 업로드 없음.'), 'ok');
+    } else {
+      setStatus(T('Please choose image files (JPG, PNG, WebP, GIF, BMP, AVIF).', '이미지 파일(JPG, PNG, WebP, GIF, BMP, AVIF)을 선택하세요.'), 'err');
+    }
+  }
+
+  function loadBitmap(file) {
+    if (window.createImageBitmap) {
+      return createImageBitmap(file).catch(function () { return loadViaImg(file); });
+    }
+    return loadViaImg(file);
+  }
+  function loadViaImg(file) {
+    return new Promise(function (resolve, reject) {
+      var img = new Image();
+      img.onload = function () {
+        resolve({ width: img.naturalWidth, height: img.naturalHeight, draw: function (ctx, w, h) { ctx.drawImage(img, 0, 0, w, h); }, close: function () { URL.revokeObjectURL(img.src); } });
+      };
+      img.onerror = function () { reject(new Error('decode failed')); };
+      img.src = URL.createObjectURL(file);
+    });
+  }
+
+  function findExifSegment(bytes) {
+    if (bytes.length < 4 || bytes[0] !== 0xFF || bytes[1] !== 0xD8) return null;
+    var off = 2;
+    while (off + 4 <= bytes.length) {
+      if (bytes[off] !== 0xFF) break;
+      var marker = bytes[off + 1];
+      if (marker === 0xDA || marker === 0xD9) break;
+      var len = (bytes[off + 2] << 8) | bytes[off + 3];
+      if (len < 2) break;
+      if (marker === 0xE1 && off + 10 <= bytes.length &&
+          bytes[off + 4] === 0x45 && bytes[off + 5] === 0x78 && bytes[off + 6] === 0x69 && bytes[off + 7] === 0x66 &&
+          bytes[off + 8] === 0x00 && bytes[off + 9] === 0x00) {
+        return bytes.slice(off, off + 2 + len);
+      }
+      off += 2 + len;
+    }
+    return null;
+  }
+  async function keepExif(srcFile, outBlob) {
+    try {
+      var src = new Uint8Array(await srcFile.arrayBuffer());
+      var seg = findExifSegment(src);
+      if (!seg) return outBlob;
+      var out = new Uint8Array(await outBlob.arrayBuffer());
+      if (out.length < 4 || out[0] !== 0xFF || out[1] !== 0xD8) return outBlob;
+      var merged = new Uint8Array(out.length + seg.length);
+      merged.set(out.slice(0, 2), 0);
+      merged.set(seg, 2);
+      merged.set(out.slice(2), 2 + seg.length);
+      return new Blob([merged], { type: 'image/jpeg' });
+    } catch (e) { return outBlob; }
+  }
+
+  async function convertOne(file) {
+    var target = $('format').value;
+    var q = parseInt($('quality').value, 10) / 100;
+    var maxDim = parseInt($('resize').value, 10) || 0;
+    var strip = $('stripMeta').checked;
+    var src = await loadBitmap(file);
+    var w = src.width, h = src.height;
+    if (maxDim && Math.max(w, h) > maxDim) {
+      var r = maxDim / Math.max(w, h);
+      w = Math.max(1, Math.round(w * r)); h = Math.max(1, Math.round(h * r));
+    }
+    var c = document.createElement('canvas');
+    c.width = w; c.height = h;
+    var ctx = c.getContext('2d');
+    if (target === 'image/jpeg') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h); }
+    if (src.draw) src.draw(ctx, w, h); else ctx.drawImage(src, 0, 0, w, h);
+    if (src.close) src.close(); else if (src.close) src.close();
+    var blob = await new Promise(function (resolve) { c.toBlob(resolve, target, target === 'image/png' ? undefined : q); });
+    if (!blob) throw new Error(T('Could not encode image', '이미지를 인코딩하지 못했습니다'));
+    if (target === 'image/webp' && blob.type !== 'image/webp') throw new Error(T('WebP encoding is not supported by this browser.', '이 브라우저는 WebP 인코딩을 지원하지 않습니다.'));
+    if (target === 'image/jpeg' && !strip && /^image\/jpe?g$/i.test(file.type)) blob = await keepExif(file, blob);
+    c.width = 0; c.height = 0;
+    return { blob: blob, w: w, h: h };
+  }
+
+  $('dropZone').addEventListener('click', function () { $('fileInput').click(); });
+  $('dropZone').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('fileInput').click(); }
+  });
+  $('fileInput').addEventListener('change', function (e) { addFiles(e.target.files); e.target.value = ''; });
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    $('dropZone').addEventListener(ev, function (e) { e.preventDefault(); $('dropZone').classList.add('dragover'); });
+  });
+  ['dragleave', 'drop'].forEach(function (ev) {
+    $('dropZone').addEventListener(ev, function (e) { e.preventDefault(); $('dropZone').classList.remove('dragover'); });
+  });
+  $('dropZone').addEventListener('drop', function (e) {
+    if (e.dataTransfer && e.dataTransfer.files) addFiles(e.dataTransfer.files);
+  });
+  $('fileList').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-idx]');
+    if (!btn || busy) return;
+    var f = files.splice(parseInt(btn.dataset.idx, 10), 1)[0];
+    if (f && f._url) URL.revokeObjectURL(f._url);
+    renderList(); clearResults();
+  });
+  $('quality').addEventListener('input', function () {
+    $('qualityOut').textContent = $('quality').value + '%';
+  });
+  $('format').addEventListener('change', function () {
+    var isPng = $('format').value === 'image/png';
+    $('qualityField').style.opacity = isPng ? '.45' : '1';
+    $('quality').disabled = isPng;
+    var label = $('format').value === 'image/webp' ? T('Convert to WebP', 'WebP로 변환')
+      : $('format').value === 'image/jpeg' ? T('Convert to JPG', 'JPG로 변환') : T('Convert to PNG', 'PNG로 변환');
+    $('convertBtn').textContent = label;
+  });
+  $('stripMeta').addEventListener('change', function () {
+    if (!$('stripMeta').checked) {
+      setStatus(T('EXIF will be kept only for JPEG → JPG conversions; all other conversions still strip metadata.',
+        'EXIF는 JPEG → JPG 변환에서만 유지되며, 다른 변환은 여전히 메타데이터를 제거합니다.'), '');
+    } else setStatus('');
+  });
+  $('clearBtn').addEventListener('click', function () {
+    if (busy) return;
+    files.forEach(function (f) { if (f._url) URL.revokeObjectURL(f._url); });
+    files = [];
+    renderList(); clearResults(); setStatus(''); setProgress(null);
+  });
+
+  $('convertBtn').addEventListener('click', async function () {
+    if (busy || !files.length) return;
+    busy = true;
+    $('convertBtn').disabled = true;
+    $('clearBtn').disabled = true;
+    clearResults();
+    var target = $('format').value;
+    var ext = EXT[target] || '.img';
+    var grid = $('resultGrid');
+    grid.innerHTML = '';
+    var totalIn = 0, totalOut = 0, okCount = 0, failCount = 0;
+    setProgress(2);
+    for (var i = 0; i < files.length; i++) {
+      setStatus(T('Converting ' + (i + 1) + ' of ' + files.length + '…', files.length + '개 중 ' + (i + 1) + '개 변환 중…'));
+      try {
+        var res = await convertOne(files[i]);
+        totalIn += files[i].size; totalOut += res.blob.size; okCount++;
+        var fname = (JY.baseName(files[i].name) || 'image') + ext;
+        var item = { blob: res.blob, name: fname, url: URL.createObjectURL(res.blob) };
+        var idx = results.length; results.push(item);
+        var pct = files[i].size ? Math.round((1 - res.blob.size / files[i].size) * 100) : 0;
+        var card = document.createElement('div'); card.className = 'result-item';
+        var img = document.createElement('img'); img.className = 'r-thumb'; img.src = item.url; img.alt = fname;
+        var nm = document.createElement('div'); nm.className = 'r-name'; nm.textContent = fname; nm.title = fname;
+        var mt = document.createElement('div'); mt.className = 'r-meta';
+        mt.textContent = res.w + '×' + res.h + ' · ' + JY.formatBytes(files[i].size) + ' → ' + JY.formatBytes(res.blob.size) + (pct > 0 ? ' (-' + pct + '%)' : '');
+        var dl = document.createElement('button'); dl.type = 'button'; dl.className = 'btn btn-secondary btn-sm r-dl';
+        dl.textContent = T('Download', '다운로드'); dl.dataset.idx = String(idx);
+        card.appendChild(img); card.appendChild(nm); card.appendChild(mt); card.appendChild(dl);
+        grid.appendChild(card);
+      } catch (err) {
+        failCount++;
+        console.warn('convert failed:', files[i].name, err);
+        var ecard = document.createElement('div'); ecard.className = 'result-item';
+        var en = document.createElement('div'); en.className = 'r-name'; en.textContent = files[i].name;
+        var em = document.createElement('div'); em.className = 'r-meta'; em.textContent = err && err.message ? err.message : T('Could not convert.', '변환하지 못했습니다.');
+        ecard.appendChild(en); ecard.appendChild(em); grid.appendChild(ecard);
+      }
+      setProgress(5 + Math.round(((i + 1) / files.length) * 90));
+    }
+    busy = false;
+    $('convertBtn').disabled = files.length === 0;
+    $('clearBtn').disabled = false;
+    $('statDone').textContent = String(okCount);
+    $('statSize').textContent = JY.formatBytes(totalIn) + ' → ' + JY.formatBytes(totalOut);
+    var saved = totalIn ? Math.round((1 - totalOut / totalIn) * 100) : 0;
+    $('statSaved').textContent = okCount ? (saved >= 0 ? '-' + saved + '%' : '+' + (-saved) + '%') : '—';
+    $('zipBtn').disabled = okCount === 0;
+    $('resultTitle').textContent = okCount ? T(okCount + ' image(s) ready', okCount + '개 이미지 준비 완료') : T('Nothing converted', '변환된 항목 없음');
+    $('resultSub').textContent = okCount ? T(okCount + ' converted to ' + target.replace('image/', '').toUpperCase() + ' · ' + JY.formatBytes(totalOut) + ' total · on your device',
+      okCount + '개를 ' + target.replace('image/', '').toUpperCase() + '로 변환 · 전체 ' + JY.formatBytes(totalOut) + ' · 기기에서 처리') : '';
+    if (failCount) setStatus(T('Done — ' + okCount + ' converted, ' + failCount + ' failed. Nothing was uploaded.', '완료 — ' + okCount + '개 변환, ' + failCount + '개 실패. 업로드 없음.'), failCount && !okCount ? 'err' : 'ok');
+    else setStatus(T('Done — ' + okCount + ' image(s) converted on your device without any upload.', '완료 — 이미지 ' + okCount + '개를 업로드 없이 기기에서 변환했습니다.'), 'ok');
+    setProgress(100);
+    setTimeout(function () { setProgress(null); }, 600);
+  });
+
+  $('resultGrid').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-idx]');
+    if (!btn) return;
+    var r = results[parseInt(btn.dataset.idx, 10)];
+    if (r) JY.downloadBlob(r.blob, r.name);
+  });
+  $('zipBtn').addEventListener('click', async function () {
+    if (!results.length) return;
+    try {
+      var zip = new JSZip();
+      results.forEach(function (r) { zip.file(r.name, r.blob); });
+      setStatus(T('Packing ZIP in your browser…', '브라우저에서 ZIP을 만드는 중…'));
+      var blob = await zip.generateAsync({ type: 'blob' });
+      JY.downloadBlob(blob, 'jy-images-' + JY.timestamp() + '.zip');
+      setStatus(T('ZIP ready — ' + results.length + ' image(s).', 'ZIP 준비 완료 — ' + results.length + '개.'), 'ok');
+    } catch (err) {
+      setStatus(T('ZIP failed: ', 'ZIP 생성 실패: ') + err.message, 'err');
+    }
+  });
+
+  document.addEventListener('jyfile:lang', function () {
+    if (!busy) renderList();
+    if (!results.length) {
+      var empty = $('resultGrid').querySelector('.empty-state');
+      if (empty) empty.textContent = T('Converted images will appear here — your files never leave this device.',
+        '변환된 이미지가 여기에 나타납니다 — 파일은 기기를 떠나지 않습니다.');
+      $('resultTitle').textContent = T('No images yet', '아직 이미지 없음');
+      $('resultSub').textContent = T('Add images, pick a target format and press Convert. Everything runs locally.',
+        '이미지를 추가하고 대상 형식을 고른 뒤 변환을 누르세요. 모든 처리는 로컬에서 실행됩니다.');
+    }
+  });
+
+  renderList();
+  clearResults();
+  $('format').dispatchEvent(new Event('change'));
+});
+</script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">JY</span><span>File Tools<small>by JYPLAYGAME</small></span></a>
+      <p data-en="Free on-device file tools. Your files never leave your device — 0% server upload, no daily limits, no sign-up. Operated by JYPLAYGAME." data-ko="무료 온디바이스 파일 도구. 파일은 기기를 떠나지 않습니다 — 서버 업로드 0%, 일일 제한 없음, 가입 없음. JYPLAYGAME 운영.">Free on-device file tools. Your files never leave your device — 0% server upload, no daily limits, no sign-up. Operated by JYPLAYGAME.</p>
+      <p class="small" style="margin-top:6px">More from JYPLAYGAME: <a href="https://tools.jyplaygame.com/">JY Tools</a> · <a href="https://payoff.jyplaygame.com/">JY Payoff</a></p>
+    </div>
+    <div class="footer-links">
+      <a href="./jpg-to-pdf.html" data-en="JPG → PDF" data-ko="JPG → PDF">JPG → PDF</a><a href="./pdf-to-jpg.html" data-en="PDF → JPG" data-ko="PDF → JPG">PDF → JPG</a><a href="./heic-to-jpg.html" data-en="HEIC → JPG" data-ko="HEIC → JPG">HEIC → JPG</a><a href="./image-converter.html" data-en="Image converter" data-ko="이미지 변환">Image converter</a><a href="./screen-recorder.html" data-en="Screen recorder" data-ko="화면 녹화">Screen recorder</a>
+      <a href="./about.html" data-en="About" data-ko="소개">About</a>
+      <a href="./privacy.html" data-en="Privacy" data-ko="개인정보">Privacy</a>
+      <a href="./terms.html" data-en="Terms" data-ko="이용약관">Terms</a>
+      <a href="./contact.html" data-en="Contact" data-ko="문의">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> JY File Tools · Operated by JYPLAYGAME</span>
+    <span data-en="100% client-side · No file uploads" data-ko="100% 클라이언트 처리 · 파일 업로드 없음">100% client-side · No file uploads</span>
+  </div>
+</footer>
+<script src="./assets/app.js"></script>
+</body>
+</html>

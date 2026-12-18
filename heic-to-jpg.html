@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEIC to JPG Converter — Free, Private, No Upload | JY File Tools</title>
+<meta name="description" content="Convert HEIC/HEIF to JPG or PNG in unlimited batches right in your browser. Quality slider, resizing, EXIF/GPS stripped. 100% on-device, no upload, no sign-up.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://file.jyplaygame.com/heic-to-jpg.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JY File Tools">
+<meta property="og:title" content="HEIC to JPG Converter — Free, Private, No Upload | JY File Tools">
+<meta property="og:description" content="Convert HEIC/HEIF to JPG or PNG in unlimited batches right in your browser. Quality slider, resizing, EXIF/GPS stripped. 100% on-device, no upload, no sign-up.">
+<meta property="og:url" content="https://file.jyplaygame.com/heic-to-jpg.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HEIC to JPG Converter — Free, Private, No Upload | JY File Tools">
+<meta name="twitter:description" content="Convert HEIC/HEIF to JPG or PNG in unlimited batches right in your browser. Quality slider, resizing, EXIF/GPS stripped. 100% on-device, no upload, no sign-up.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%232563eb'/%3E%3Cpath d='M19 15h17l9 9v25a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V18a3 3 0 0 1 3-3z' fill='%23fff'/%3E%3Cpath d='M36 15v9h9' fill='%23c9dafd'/%3E%3Cpath d='M24 32h16M24 39h11' stroke='%232563eb' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<script>try{if(localStorage.getItem('jyfile-lang')==='ko')document.documentElement.lang='ko';}catch(e){}</script>
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "HEIC to JPG Converter",
+  "description": "Free on-device batch HEIC/HEIF to JPG or PNG converter with quality slider, resizing and EXIF/GPS stripping. Unlimited, no upload.",
+  "url": "https://file.jyplaygame.com/heic-to-jpg.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any (modern web browser)",
+  "browserRequirements": "Requires JavaScript. Runs fully in the browser.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "JYPLAYGAME"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://file.jyplaygame.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "HEIC to JPG",
+      "item": "https://file.jyplaygame.com/heic-to-jpg.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is HEIC, and why convert it to JPG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HEIC (High Efficiency Image Container) is the default photo format on iPhones and many newer Android phones. It stores photos efficiently, but many Windows computers, Android apps, websites and upload forms cannot open it. Converting to JPG makes the photos open everywhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my HEIC photos uploaded to a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The HEIC/HEIF decoder (libheif compiled to WebAssembly) runs inside your browser tab. Your photos — and the GPS location stored in them — never leave your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does converting remove EXIF and GPS location data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. HEIC files are re-encoded into a new JPG or PNG inside your browser, and the output contains no EXIF metadata, no GPS coordinates, no camera serial number and no device model. That is a privacy benefit when you share photos online."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a limit on how many HEIC files I can convert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You can select a whole folder of photos at once. There is no daily quota or file-count cap; the only practical limit is your device's memory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I convert HEIC to PNG instead of JPG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Choose PNG in the output format menu. PNG is lossless and keeps transparency, but files are much larger than JPG, so JPG is the better default for camera photos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the HEIC converter work on Windows, Mac, iPhone and Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It is a web page that runs in any modern browser. On iPhone, open it in Safari, tap the upload box and pick your photos; on Windows or Mac, just drag the .heic files in. No app or plugin is needed."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="JY File Tools home">
+      <span class="brand-mark" aria-hidden="true">JY</span>
+      <span>File Tools<small>by JYPLAYGAME · 100% on-device</small></span>
+    </a>
+    <div class="header-right">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="한국어로 전환">한국어</button>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation"><a href="./index.html" data-en="Home" data-ko="홈">Home</a><a href="./jpg-to-pdf.html" data-en="JPG → PDF" data-ko="JPG → PDF">JPG → PDF</a><a href="./pdf-to-jpg.html" data-en="PDF → JPG" data-ko="PDF → JPG">PDF → JPG</a><a href="./heic-to-jpg.html" aria-current="page" data-en="HEIC → JPG" data-ko="HEIC → JPG">HEIC → JPG</a><a href="./image-converter.html" data-en="Image converter" data-ko="이미지 변환">Image converter</a><a href="./screen-recorder.html" data-en="Screen recorder" data-ko="화면 녹화">Screen recorder</a></nav>
+  </div>
+</header>
+<main id="main" class="container tool-shell">
+  <div class="tool-head">
+    <div class="eyebrow"><span class="dot" aria-hidden="true"></span> <span class="i18n-en">100% on-device tool · zero upload</span><span class="i18n-ko">100% 온디바이스 도구 · 업로드 0</span></div>
+    <h1><span class="i18n-en">HEIC to JPG Converter — Free, Private, No Upload</span><span class="i18n-ko">HEIC → JPG 변환기 — 무료, 비공개, 업로드 없음</span></h1>
+    <p class="lede"><span class="i18n-en">Convert iPhone HEIC/HEIF photos to JPG or PNG in unlimited batches. Adjust quality, resize, and strip EXIF/GPS location data automatically — all inside your browser.</span><span class="i18n-ko">아이폰 HEIC/HEIF 사진을 JPG·PNG로 무제한 일괄 변환합니다. 화질 조절, 크기 변경, EXIF·GPS 위치 정보 자동 제거 — 모두 브라우저 안에서.</span></p>
+    <p class="trust-line">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-2.9 8.1-7 10-4.1-1.9-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      <span><strong data-en="Your files never leave your device — 0% server upload, no daily limits, no sign-up." data-ko="파일은 기기를 떠나지 않습니다 — 서버 업로드 0%, 일일 제한 없음, 가입 없음.">Your files never leave your device — 0% server upload, no daily limits, no sign-up.</strong></span>
+    </p>
+    <div class="meta-row">
+      <span class="pill ok" data-en="No upload" data-ko="업로드 없음">No upload</span>
+      <span class="pill ok" data-en="Unlimited &amp; free" data-ko="무제한 · 무료">Unlimited &amp; free</span>
+      <span class="pill ok" data-en="No sign-up" data-ko="가입 없음">No sign-up</span>
+      <span class="pill" data-en="Last reviewed: December 2026" data-ko="검토일: 2026년 12월">Last reviewed: December 2026</span>
+    </div>
+  </div>
+
+  <div class="tool-layout">
+    <section class="panel" aria-label="Tool controls">
+    <div class="panel-head">
+      <h2 data-en="1. Choose HEIC photos" data-ko="1. HEIC 사진 선택">1. Choose HEIC photos</h2>
+      <span class="pill" id="fileCount">0</span>
+    </div>
+    <div class="dropzone" id="dropZone" tabindex="0" role="button" aria-label="Add HEIC photos">
+      <div class="dz-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+      </div>
+      <div class="dz-title" data-en="Drop HEIC / HEIF photos here — or click to browse" data-ko="HEIC / HEIF 사진을 여기로 끌어다 놓거나 클릭해 선택">Drop HEIC / HEIF photos here — or click to browse</div>
+      <p class="dz-sub" data-en=".heic · .heif · unlimited batch · no upload" data-ko=".heic · .heif · 무제한 일괄 · 업로드 없음">.heic · .heif · unlimited batch · no upload</p>
+      <input type="file" id="fileInput" accept=".heic,.heif,image/heic,image/heif,image/heic-sequence,image/heif-sequence" multiple>
+    </div>
+    <div class="file-list" id="fileList"></div>
+    <p class="note" id="emptyHint" data-en="Your photos never leave this device. HEIC files are decoded locally with libheif (WebAssembly)." data-ko="사진은 기기를 떠나지 않습니다. HEIC 파일은 libheif(WebAssembly)로 로컬에서 디코딩됩니다.">Your photos never leave this device. HEIC files are decoded locally with libheif (WebAssembly).</p>
+
+    <div class="divider"></div>
+    <div class="panel-head">
+      <h2 data-en="2. Output options" data-ko="2. 출력 옵션">2. Output options</h2>
+    </div>
+    <div class="opt-grid">
+      <div class="field">
+        <label for="format" data-en="Output format" data-ko="출력 형식">Output format</label>
+        <select id="format">
+          <option value="image/jpeg" data-en="JPG (recommended)" data-ko="JPG (추천)">JPG (recommended)</option>
+          <option value="image/png" data-en="PNG (lossless)" data-ko="PNG (무손실)">PNG (lossless)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="maxWidth" data-en="Maximum width" data-ko="최대 너비">Maximum width</label>
+        <select id="maxWidth">
+          <option value="0" data-en="Original size" data-ko="원본 크기">Original size</option>
+          <option value="3840" data-en="3840 px (4K)" data-ko="3840 px (4K)">3840 px (4K)</option>
+          <option value="2560" data-en="2560 px" data-ko="2560 px">2560 px</option>
+          <option value="1920" data-en="1920 px (Full HD)" data-ko="1920 px (Full HD)">1920 px (Full HD)</option>
+          <option value="1280" data-en="1280 px (web)" data-ko="1280 px (웹)">1280 px (web)</option>
+        </select>
+      </div>
+      <div class="field" style="grid-column: 1 / -1" id="qualityField">
+        <label for="quality" data-en="JPG quality" data-ko="JPG 화질">JPG quality</label>
+        <div class="range-row">
+          <input type="range" id="quality" min="60" max="100" step="1" value="90">
+          <span class="range-val" id="qualityOut">90%</span>
+        </div>
+      </div>
+    </div>
+    <label class="check-row" for="stripMeta">
+      <input type="checkbox" id="stripMeta" checked>
+      <span><span data-en="Strip EXIF &amp; GPS metadata (recommended)" data-ko="EXIF·GPS 메타데이터 제거 (추천)">Strip EXIF &amp; GPS metadata (recommended)</span><br>
+      <span class="hint" style="font-weight:500" data-en="Converted photos are freshly encoded and never contain location data." data-ko="변환된 사진은 새로 인코딩되며 위치 정보가 절대 남지 않습니다.">Converted photos are freshly encoded and never contain location data.</span></span>
+    </label>
+
+    <div class="actions-row">
+      <button class="btn btn-primary" id="convertBtn" type="button" disabled data-en="Convert to JPG" data-ko="JPG로 변환">Convert to JPG</button>
+      <button class="btn btn-secondary" id="clearBtn" type="button" data-en="Clear all" data-ko="모두 지우기">Clear all</button>
+    </div>
+    <div class="progress" id="progress"><i></i></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    </section>
+    <section class="result-column" aria-label="Results">
+    <div class="result-hero">
+      <div class="label" data-en="Converted photos" data-ko="변환된 사진">Converted photos</div>
+      <div class="big" id="resultTitle" data-en="No photos yet" data-ko="아직 사진 없음">No photos yet</div>
+      <div class="sub" id="resultSub" data-en="Add HEIC photos and press Convert. Decoding happens locally in your browser." data-ko="HEIC 사진을 추가하고 변환을 누르세요. 디코딩은 브라우저에서 로컬로 이루어집니다.">Add HEIC photos and press Convert.</div>
+      <div class="actions-row">
+        <button class="btn btn-success" id="zipBtn" type="button" disabled data-en="Download all as ZIP" data-ko="ZIP으로 모두 다운로드">Download all as ZIP</button>
+      </div>
+    </div>
+    <div class="stat-grid">
+      <div class="stat"><div class="label" data-en="Converted" data-ko="변환됨">Converted</div><div class="value" id="statDone">0</div><div class="note" data-en="Photos ready" data-ko="준비된 사진">Photos ready</div></div>
+      <div class="stat"><div class="label" data-en="Total output" data-ko="전체 출력">Total output</div><div class="value" id="statSize">—</div><div class="note" data-en="Saved to your device" data-ko="기기에 저장">Saved to your device</div></div>
+      <div class="stat"><div class="label" data-en="Metadata" data-ko="메타데이터">Metadata</div><div class="value" id="statMeta" data-en="Stripped" data-ko="제거됨">Stripped</div><div class="note" data-en="EXIF &amp; GPS removed" data-ko="EXIF·GPS 제거">EXIF &amp; GPS removed</div></div>
+    </div>
+    <div class="table-card">
+      <div class="table-head">
+        <div>
+          <h3 data-en="Converted JPG / PNG files" data-ko="변환된 JPG / PNG 파일">Converted JPG / PNG files</h3>
+          <p class="table-sub" data-en="Save any photo individually, or grab the whole batch as a ZIP." data-ko="사진을 하나씩 저장하거나 전체 배치를 ZIP으로 받으세요.">Save any photo individually, or grab the whole batch as a ZIP.</p>
+        </div>
+      </div>
+      <div class="result-grid" id="resultGrid">
+        <div class="empty-state" id="emptyResult" style="grid-column: 1 / -1" data-en="Converted photos will appear here — your HEIC files never leave this device." data-ko="변환된 사진이 여기에 나타납니다 — HEIC 파일은 기기를 떠나지 않습니다.">Converted photos will appear here — your HEIC files never leave this device.</div>
+      </div>
+    </div>
+    </section>
+  </div>
+
+  <section class="guide">
+    <div class="guide-grid">
+      <article class="prose">
+        <div class="i18n-en"><h2>How to convert iPhone HEIC photos to JPG — without uploading your pictures</h2>
+<p>If you have ever copied photos from an iPhone to a Windows PC and found that they would not open, or tried to attach one to a website that rejects .heic files, you have met HEIC. Apple switched to HEIC years ago because it stores the same image at roughly half the size of a JPG, but plenty of software still expects JPG or PNG. This converter decodes HEIC/HEIF files and saves them as standard JPG or PNG right in your browser.</p>
+<h3>Step by step</h3>
+<ol>
+<li><strong>Add your HEIC photos.</strong> Drag as many .heic or .heif files as you like onto the box, or click it to pick a whole folder from your phone or computer.</li>
+<li><strong>Choose output options.</strong> Keep JPG for the smallest, most compatible files, or pick PNG for lossless output. Set the quality slider (90% is visually identical to the original for most photos), choose a maximum width if you want smaller files, and leave EXIF/GPS stripping on.</li>
+<li><strong>Convert.</strong> Each photo is decoded locally by libheif (WebAssembly) and re-encoded. A progress bar shows how the batch is going.</li>
+<li><strong>Download.</strong> Save photos one at a time or press Download all as ZIP to get the whole batch in one archive.</li>
+</ol>
+<h3>Why on-device matters for photos</h3>
+<p>iPhone photos carry EXIF metadata that can include the exact GPS coordinates where the picture was taken, the date, and the device model. Uploading those files to an unknown converter exposes all of that. Here, the decoding and re-encoding happen inside your browser tab: nothing is transmitted, and the JPG/PNG you download is freshly encoded without EXIF or GPS data.</p>
+<h3>Good to know</h3>
+<p>Live Photos are converted as their still key photo — the short video part is not included. Multi-image HEIC bursts are exported as the first image. Very large batches (hundreds of 12 MP photos) work best on a computer; on a phone, convert 20–50 at a time for smooth results. The conversion can take a few seconds per photo on older devices. The quality slider has no effect when PNG is selected, because PNG is a lossless format. If you want to merge converted photos into one document afterwards, the JPG to PDF converter is one tap away — the JPGs never leave your device there either.</p></div><div class="i18n-ko"><h2>아이폰 HEIC 사진을 업로드 없이 JPG로 바꾸는 방법</h2>
+<p>아이폰 사진을 윈도우 PC로 옮겼는데 열리지 않거나, .heic 파일을 거부하는 웹사이트에 첨부하려다 막힌 적이 있다면 HEIC를 만난 것입니다. 애플은 같은 화질을 JPG의 절반 정도 크기로 저장하기 위해 오래전부터 HEIC를 씁니다. 하지만 아직 JPG·PNG만 기대하는 소프트웨어가 많습니다. 이 변환기는 HEIC/HEIF 파일을 브라우저 안에서 바로 표준 JPG·PNG로 디코딩해 저장합니다.</p>
+<h3>사용 순서</h3>
+<ol>
+<li><strong>HEIC 사진 추가.</strong> .heic 또는 .heif 파일을 상자에 원하는 만큼 끌어다 놓거나, 상자를 클릭해 휴대폰·컴퓨터에서 폴더째 선택하세요.</li>
+<li><strong>출력 옵션 선택.</strong> 가장 작고 호환성이 좋은 JPG를 유지하거나 무손실 PNG를 고르세요. 화질 슬라이더(대부분 사진에서 90%면 원본과 구분 어려움), 파일을 줄일 최대 너비를 고르고 EXIF/GPS 제거는 켜 두세요.</li>
+<li><strong>변환.</strong> 각 사진은 libheif(WebAssembly)로 로컬에서 디코딩·재인코딩됩니다. 진행률 막대로 배치 진행 상황을 볼 수 있습니다.</li>
+<li><strong>다운로드.</strong> 사진을 하나씩 저장하거나 'ZIP으로 모두 다운로드'로 전체 배치를 한 아카이브에 받으세요.</li>
+</ol>
+<h3>사진에서 온디바이스가 중요한 이유</h3>
+<p>아이폰 사진의 EXIF 메타데이터에는 사진을 찍은 정확한 GPS 좌표, 날짜, 기기 모델이 들어갈 수 있습니다. 이런 파일을 모르는 변환 사이트에 올리면 그 정보가 모두 노출됩니다. 여기서는 디코딩과 재인코딩이 브라우저 탭 안에서 일어나므로 아무것도 전송되지 않으며, 받는 JPG·PNG는 EXIF·GPS 없이 새로 인코딩됩니다.</p>
+<h3>알아 두면 좋은 점</h3>
+<p>라이브 포토는 정지 상태의 키 사진만 변환되며 짧은 영상 부분은 포함되지 않습니다. 여러 장이 묶인 HEIC 버스트는 첫 이미지만 내보냅니다. 수백 장의 12MP 사진 같은 대용량 배치는 컴퓨터에서 하는 것이 가장 좋고, 휴대폰에서는 한 번에 20~50장씩 변환하면 부드럽게 동작합니다. 오래된 기기에서는 사진 한 장당 몇 초가 걸릴 수 있습니다. PNG를 고르면 무손실 형식이므로 화질 슬라이더는 적용되지 않습니다. 변환한 사진을 나중에 하나의 문서로 묶고 싶다면 JPG → PDF 변환기를 이용하세요. 그곳에서도 JPG는 기기를 떠나지 않습니다.</p></div>
+        <h2 id="faq"><span class="i18n-en">Frequently asked questions</span><span class="i18n-ko">자주 묻는 질문</span></h2>
+        <div class="faq"><details><summary><span class="i18n-en">What is HEIC, and why convert it to JPG?</span><span class="i18n-ko">HEIC가 뭐고 왜 JPG로 바꿔야 하나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>HEIC (High Efficiency Image Container) is the default photo format on iPhones and many newer Android phones. It stores photos efficiently, but many Windows computers, Android apps, websites and upload forms cannot open it. Converting to JPG makes the photos open everywhere.</p></div><div class="i18n-ko"><p>HEIC(고효율 이미지 컨테이너)는 아이폰과 최신 안드로이드 휴대폰의 기본 사진 형식입니다. 사진을 효율적으로 저장하지만 많은 윈도우 PC, 안드로이드 앱, 웹사이트, 업로드 서식이 열지 못합니다. JPG로 바꾸면 어디서든 열립니다.</p></div></div></details><details><summary><span class="i18n-en">Are my HEIC photos uploaded to a server?</span><span class="i18n-ko">HEIC 사진이 서버로 업로드되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>No. The HEIC/HEIF decoder (libheif compiled to WebAssembly) runs inside your browser tab. Your photos — and the GPS location stored in them — never leave your device.</p></div><div class="i18n-ko"><p>아니요. HEIC/HEIF 디코더(WebAssembly로 컴파일된 libheif)가 브라우저 탭 안에서 실행됩니다. 사진과 그 안에 저장된 GPS 위치도 기기를 떠나지 않습니다.</p></div></div></details><details><summary><span class="i18n-en">Does converting remove EXIF and GPS location data?</span><span class="i18n-ko">변환하면 EXIF와 GPS 위치 정보가 제거되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Yes. HEIC files are re-encoded into a new JPG or PNG inside your browser, and the output contains no EXIF metadata, no GPS coordinates, no camera serial number and no device model. That is a privacy benefit when you share photos online.</p></div><div class="i18n-ko"><p>네. HEIC 파일은 브라우저 안에서 새 JPG·PNG로 재인코딩되며, 결과물에는 EXIF 메타데이터, GPS 좌표, 카메라 일련번호, 기기 모델이 들어가지 않습니다. 사진을 온라인에 공유할 때 개인정보 보호에 도움이 됩니다.</p></div></div></details><details><summary><span class="i18n-en">Is there a limit on how many HEIC files I can convert?</span><span class="i18n-ko">HEIC 파일을 몇 장까지 변환할 수 있나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>No. You can select a whole folder of photos at once. There is no daily quota or file-count cap; the only practical limit is your device's memory.</p></div><div class="i18n-ko"><p>제한이 없습니다. 사진 폴더 전체를 한 번에 선택할 수 있고, 일일 할당량이나 파일 개수 상한도 없습니다. 실질적인 한계는 기기 메모리뿐입니다.</p></div></div></details><details><summary><span class="i18n-en">Can I convert HEIC to PNG instead of JPG?</span><span class="i18n-ko">JPG 대신 PNG로 변환할 수 있나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Yes. Choose PNG in the output format menu. PNG is lossless and keeps transparency, but files are much larger than JPG, so JPG is the better default for camera photos.</p></div><div class="i18n-ko"><p>네. 출력 형식 메뉴에서 PNG를 고르세요. PNG는 무손실이고 투명도를 유지하지만 파일이 JPG보다 훨씬 큽니다. 카메라 사진에는 JPG가 더 좋은 기본값입니다.</p></div></div></details><details><summary><span class="i18n-en">Does the HEIC converter work on Windows, Mac, iPhone and Android?</span><span class="i18n-ko">윈도우, 맥, 아이폰, 안드로이드에서 모두 되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Yes. It is a web page that runs in any modern browser. On iPhone, open it in Safari, tap the upload box and pick your photos; on Windows or Mac, just drag the .heic files in. No app or plugin is needed.</p></div><div class="i18n-ko"><p>네. 최신 브라우저에서 동작하는 웹 페이지입니다. 아이폰에서는 Safari로 열어 업로드 상자를 탭하고 사진을 고르세요. 윈도우·맥에서는 .heic 파일을 끌어다 놓기만 하면 됩니다. 앱이나 플러그인이 필요 없습니다.</p></div></div></details></div>
+        <div class="disclaimer"><div class="i18n-en"><strong>Privacy note:</strong> This tool runs entirely in your browser. Files you select are read locally and are never uploaded, stored, or shared by JY File Tools. Close the tab to clear everything from memory.</div><div class="i18n-ko"><strong>개인정보 안내:</strong> 이 도구는 전적으로 브라우저에서 실행됩니다. 선택한 파일은 로컬에서만 읽히며 JY File Tools가 업로드·저장·공유하지 않습니다. 탭을 닫으면 메모리에서 모두 지워집니다.</div></div>
+      </article>
+      <aside class="guide-aside">
+        
+<div class="aside-card dark">
+  <h3 data-en="GPS stays out of your share" data-ko="공유해도 위치 정보는 남지 않음">GPS stays out of your share</h3>
+  <p data-en="HEIC photos are re-encoded in your browser without EXIF or GPS metadata — and the originals are never uploaded." data-ko="HEIC 사진은 브라우저에서 EXIF·GPS 없이 재인코딩되며, 원본은 절대 업로드되지 않습니다."></p>
+</div>
+<div class="aside-card">
+  <h3 data-en="Recommended settings" data-ko="추천 설정">Recommended settings</h3>
+  <ul>
+    <li data-en="Format: JPG · Quality: 90%" data-ko="형식: JPG · 화질: 90%">Format: JPG · Quality: 90%</li>
+    <li data-en="Max width: Original for printing" data-ko="최대 너비: 인쇄용은 원본">Max width: Original for printing</li>
+    <li data-en="Max width: 1920 px for web &amp; chat" data-ko="최대 너비: 웹·메신저용은 1920 px">Max width: 1920 px for web &amp; chat</li>
+  </ul>
+</div>
+<div class="aside-card">
+  <h3 data-en="Other tools" data-ko="다른 도구">Other tools</h3>
+  <ul>
+    <li><a href="./image-converter.html">Image converter</a></li>
+    <li><a href="./jpg-to-pdf.html">JPG to PDF</a></li>
+    <li><a href="./pdf-to-jpg.html">PDF to JPG</a></li>
+    <li><a href="./screen-recorder.html">Screen recorder</a></li>
+  </ul>
+</div>
+      </aside>
+    </div>
+  </section>
+</main>
+<script src="./vendor/heic2any.min.js"></script>
+<script src="./vendor/jszip.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var files = [];
+  var results = [];
+  var busy = false;
+
+  function setStatus(msg, cls) {
+    var el = $('status');
+    el.textContent = msg || '';
+    el.className = 'status' + (cls ? ' ' + cls : '');
+  }
+  function setProgress(p) {
+    var bar = $('progress');
+    if (p == null || p < 0) { bar.classList.remove('show'); return; }
+    bar.classList.add('show');
+    bar.firstElementChild.style.width = Math.max(0, Math.min(100, p)) + '%';
+  }
+  function clearResults() {
+    results.forEach(function (r) { try { URL.revokeObjectURL(r.url); } catch (e) {} });
+    results = [];
+    $('resultGrid').innerHTML = '';
+    var empty = document.createElement('div');
+    empty.className = 'empty-state';
+    empty.style.gridColumn = '1 / -1';
+    empty.textContent = T('Converted photos will appear here — your HEIC files never leave this device.',
+      '변환된 사진이 여기에 나타납니다 — HEIC 파일은 기기를 떠나지 않습니다.');
+    $('resultGrid').appendChild(empty);
+    $('zipBtn').disabled = true;
+    $('statDone').textContent = '0';
+    $('statSize').textContent = '—';
+    $('resultTitle').textContent = T('No photos yet', '아직 사진 없음');
+    $('resultSub').textContent = T('Add HEIC photos and press Convert. Decoding happens locally in your browser.',
+      'HEIC 사진을 추가하고 변환을 누르세요. 디코딩은 브라우저에서 로컬로 이루어집니다.');
+  }
+  function renderList() {
+    var list = $('fileList');
+    list.innerHTML = '';
+    $('fileCount').textContent = String(files.length);
+    $('convertBtn').disabled = files.length === 0 || busy;
+    $('emptyHint').style.display = files.length ? 'none' : '';
+    files.forEach(function (f, i) {
+      var row = document.createElement('div');
+      row.className = 'file-item';
+      row.style.cursor = 'default';
+      var badge = document.createElement('div');
+      badge.className = 'thumb';
+      badge.style.display = 'grid'; badge.style.placeItems = 'center';
+      badge.style.fontSize = '.68rem'; badge.style.fontWeight = '800'; badge.style.color = '#2563eb';
+      badge.textContent = 'HEIC';
+      var meta = document.createElement('div'); meta.className = 'f-meta';
+      var nm = document.createElement('div'); nm.className = 'f-name'; nm.textContent = f.name; nm.title = f.name;
+      var sz = document.createElement('div'); sz.className = 'f-size'; sz.textContent = (i + 1) + ' · ' + JY.formatBytes(f.size);
+      meta.appendChild(nm); meta.appendChild(sz);
+      var acts = document.createElement('div'); acts.className = 'f-actions';
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'icon-btn danger'; btn.textContent = '✕';
+      btn.setAttribute('aria-label', T('Remove', '삭제')); btn.dataset.idx = String(i);
+      acts.appendChild(btn);
+      row.appendChild(badge); row.appendChild(meta); row.appendChild(acts);
+      list.appendChild(row);
+    });
+  }
+  function addFiles(fileList) {
+    if (busy) return;
+    var arr = Array.prototype.slice.call(fileList || []);
+    var ok = 0, skipped = 0;
+    arr.forEach(function (f) {
+      if (/\.(heic|heif)$/i.test(f.name) || /^image\/hei[cf]/i.test(f.type)) { files.push(f); ok++; }
+      else skipped++;
+    });
+    renderList(); clearResults();
+    if (!ok) {
+      setStatus(T('Please choose .heic or .heif photos from your iPhone or camera.', '.heic 또는 .heif 사진(아이폰·카메라)을 선택하세요.'), 'err');
+    } else if (skipped) {
+      setStatus(T(ok + ' HEIC photo(s) added · skipped ' + skipped + ' non-HEIC file(s).', 'HEIC 사진 ' + ok + '장 추가 · HEIC가 아닌 파일 ' + skipped + '개는 건너뜀.'), 'ok');
+    } else {
+      setStatus(T(ok + ' HEIC photo(s) ready — nothing was uploaded.', 'HEIC 사진 ' + ok + '장 준비됨 — 업로드된 내용은 없습니다.'), 'ok');
+    }
+  }
+  function loadImage(blob) {
+    return new Promise(function (resolve, reject) {
+      var img = new Image();
+      img.onload = function () { resolve(img); };
+      img.onerror = function () { reject(new Error('image decode failed')); };
+      img.src = URL.createObjectURL(blob);
+    });
+  }
+  async function convertOne(file) {
+    var fmt = $('format').value;
+    var quality = parseInt($('quality').value, 10) / 100;
+    var maxW = parseInt($('maxWidth').value, 10) || 0;
+    var raw = await heic2any({ blob: file, toType: fmt, quality: quality });
+    var blob = Array.isArray(raw) ? raw[0] : raw;
+    if (!blob) throw new Error('empty output');
+    if (maxW > 0) {
+      var img = await loadImage(blob);
+      if (img.naturalWidth > maxW) {
+        var ratio = maxW / img.naturalWidth;
+        var c = document.createElement('canvas');
+        c.width = Math.round(img.naturalWidth * ratio);
+        c.height = Math.round(img.naturalHeight * ratio);
+        var ctx = c.getContext('2d');
+        if (fmt === 'image/jpeg') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, c.width, c.height); }
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        var scaled = await new Promise(function (resolve) { c.toBlob(resolve, fmt, fmt === 'image/jpeg' ? quality : undefined); });
+        if (scaled) blob = scaled;
+        URL.revokeObjectURL(img.src);
+      } else {
+        URL.revokeObjectURL(img.src);
+      }
+    }
+    return blob;
+  }
+
+  $('dropZone').addEventListener('click', function () { $('fileInput').click(); });
+  $('dropZone').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('fileInput').click(); }
+  });
+  $('fileInput').addEventListener('change', function (e) { addFiles(e.target.files); e.target.value = ''; });
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    $('dropZone').addEventListener(ev, function (e) { e.preventDefault(); $('dropZone').classList.add('dragover'); });
+  });
+  ['dragleave', 'drop'].forEach(function (ev) {
+    $('dropZone').addEventListener(ev, function (e) { e.preventDefault(); $('dropZone').classList.remove('dragover'); });
+  });
+  $('dropZone').addEventListener('drop', function (e) {
+    if (e.dataTransfer && e.dataTransfer.files) addFiles(e.dataTransfer.files);
+  });
+  $('fileList').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-idx]');
+    if (!btn || busy) return;
+    files.splice(parseInt(btn.dataset.idx, 10), 1);
+    renderList(); clearResults();
+  });
+  $('quality').addEventListener('input', function () {
+    $('qualityOut').textContent = $('quality').value + '%';
+  });
+  $('format').addEventListener('change', function () {
+    var isPng = $('format').value === 'image/png';
+    $('qualityField').style.opacity = isPng ? '.45' : '1';
+    $('quality').disabled = isPng;
+    $('convertBtn').textContent = isPng ? T('Convert to PNG', 'PNG로 변환') : T('Convert to JPG', 'JPG로 변환');
+  });
+  $('stripMeta').addEventListener('change', function () {
+    if (!$('stripMeta').checked) {
+      setStatus(T('Note: HEIC decoding in the browser always produces clean files without EXIF/GPS — metadata cannot be carried over.', '참고: 브라우저의 HEIC 디코딩은 항상 EXIF·GPS가 없는 깨끗한 파일을 만들며 메타데이터를 옮길 수 없습니다.'), '');
+    } else setStatus('');
+  });
+
+  $('clearBtn').addEventListener('click', function () {
+    if (busy) return;
+    files = [];
+    renderList(); clearResults(); setStatus(''); setProgress(null);
+  });
+
+  $('convertBtn').addEventListener('click', async function () {
+    if (busy || !files.length) return;
+    busy = true;
+    $('convertBtn').disabled = true;
+    $('clearBtn').disabled = true;
+    clearResults();
+    var fmt = $('format').value;
+    var ext = fmt === 'image/png' ? '.png' : '.jpg';
+    var grid = $('resultGrid');
+    grid.innerHTML = '';
+    var totalBytes = 0, okCount = 0, failCount = 0;
+    setProgress(2);
+    for (var i = 0; i < files.length; i++) {
+      setStatus(T('Converting ' + (i + 1) + ' of ' + files.length + '…', files.length + '장 중 ' + (i + 1) + '장 변환 중…'));
+      try {
+        var blob = await convertOne(files[i]);
+        totalBytes += blob.size; okCount++;
+        var fname = (JY.baseName(files[i].name) || 'photo') + ext;
+        var item = { blob: blob, name: fname, url: URL.createObjectURL(blob) };
+        var idx = results.length;
+        results.push(item);
+        var card = document.createElement('div'); card.className = 'result-item';
+        var img = document.createElement('img'); img.className = 'r-thumb'; img.src = item.url; img.alt = fname;
+        var nm = document.createElement('div'); nm.className = 'r-name'; nm.textContent = fname; nm.title = fname;
+        var mt = document.createElement('div'); mt.className = 'r-meta';
+        mt.textContent = JY.formatBytes(files[i].size) + ' → ' + JY.formatBytes(blob.size);
+        var dl = document.createElement('button'); dl.type = 'button'; dl.className = 'btn btn-secondary btn-sm r-dl';
+        dl.textContent = T('Download', '다운로드'); dl.dataset.idx = String(idx);
+        card.appendChild(img); card.appendChild(nm); card.appendChild(mt); card.appendChild(dl);
+        grid.appendChild(card);
+      } catch (err) {
+        failCount++;
+        console.warn('HEIC convert failed:', files[i].name, err);
+        var ecard = document.createElement('div'); ecard.className = 'result-item';
+        var en = document.createElement('div'); en.className = 'r-name'; en.textContent = files[i].name;
+        var em = document.createElement('div'); em.className = 'r-meta';
+        em.textContent = T('Could not decode — not a valid HEIC/HEIF file.', '디코딩 실패 — 올바른 HEIC/HEIF 파일이 아닙니다.');
+        ecard.appendChild(en); ecard.appendChild(em); grid.appendChild(ecard);
+      }
+      setProgress(5 + Math.round(((i + 1) / files.length) * 90));
+    }
+    busy = false;
+    $('convertBtn').disabled = files.length === 0;
+    $('clearBtn').disabled = false;
+    $('statDone').textContent = String(okCount);
+    $('statSize').textContent = JY.formatBytes(totalBytes);
+    $('statMeta').textContent = T('Stripped', '제거됨');
+    $('zipBtn').disabled = okCount === 0;
+    $('resultTitle').textContent = okCount ? T(okCount + ' photo(s) ready', okCount + '장 준비 완료') : T('Nothing converted', '변환된 항목 없음');
+    $('resultSub').textContent = okCount
+      ? T(okCount + ' converted · ' + JY.formatBytes(totalBytes) + ' total · EXIF/GPS removed', okCount + '장 변환 · 전체 ' + JY.formatBytes(totalBytes) + ' · EXIF/GPS 제거')
+      : T('Check that the files are genuine .heic or .heif photos.', '파일이 실제 .heic 또는 .heif 사진인지 확인하세요.');
+    if (failCount) {
+      setStatus(T('Done — ' + okCount + ' converted, ' + failCount + ' failed. Nothing was uploaded.', '완료 — ' + okCount + '장 변환, ' + failCount + '장 실패. 업로드 없음.'), failCount && !okCount ? 'err' : 'ok');
+    } else {
+      setStatus(T('Done — ' + okCount + ' HEIC photo(s) converted on your device without any upload.', '완료 — HEIC 사진 ' + okCount + '장을 업로드 없이 기기에서 변환했습니다.'), 'ok');
+    }
+    setProgress(100);
+    setTimeout(function () { setProgress(null); }, 600);
+  });
+
+  $('resultGrid').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-idx]');
+    if (!btn) return;
+    var r = results[parseInt(btn.dataset.idx, 10)];
+    if (r) JY.downloadBlob(r.blob, r.name);
+  });
+
+  $('zipBtn').addEventListener('click', async function () {
+    if (!results.length) return;
+    try {
+      var zip = new JSZip();
+      results.forEach(function (r) { zip.file(r.name, r.blob); });
+      setStatus(T('Packing ZIP in your browser…', '브라우저에서 ZIP을 만드는 중…'));
+      var blob = await zip.generateAsync({ type: 'blob' });
+      JY.downloadBlob(blob, 'jy-heic-to-jpg-' + JY.timestamp() + '.zip');
+      setStatus(T('ZIP ready — ' + results.length + ' photo(s).', 'ZIP 준비 완료 — ' + results.length + '장.'), 'ok');
+    } catch (err) {
+      setStatus(T('ZIP failed: ', 'ZIP 생성 실패: ') + err.message, 'err');
+    }
+  });
+
+  document.addEventListener('jyfile:lang', function () {
+    if (!busy) renderList();
+    if (!results.length) {
+      var empty = $('resultGrid').querySelector('.empty-state');
+      if (empty) empty.textContent = T('Converted photos will appear here — your HEIC files never leave this device.',
+        '변환된 사진이 여기에 나타납니다 — HEIC 파일은 기기를 떠나지 않습니다.');
+      $('resultTitle').textContent = T('No photos yet', '아직 사진 없음');
+      $('resultSub').textContent = T('Add HEIC photos and press Convert. Decoding happens locally in your browser.',
+        'HEIC 사진을 추가하고 변환을 누르세요. 디코딩은 브라우저에서 로컬로 이루어집니다.');
+    }
+  });
+
+  renderList();
+  clearResults();
+});
+</script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">JY</span><span>File Tools<small>by JYPLAYGAME</small></span></a>
+      <p data-en="Free on-device file tools. Your files never leave your device — 0% server upload, no daily limits, no sign-up. Operated by JYPLAYGAME." data-ko="무료 온디바이스 파일 도구. 파일은 기기를 떠나지 않습니다 — 서버 업로드 0%, 일일 제한 없음, 가입 없음. JYPLAYGAME 운영.">Free on-device file tools. Your files never leave your device — 0% server upload, no daily limits, no sign-up. Operated by JYPLAYGAME.</p>
+      <p class="small" style="margin-top:6px">More from JYPLAYGAME: <a href="https://tools.jyplaygame.com/">JY Tools</a> · <a href="https://payoff.jyplaygame.com/">JY Payoff</a></p>
+    </div>
+    <div class="footer-links">
+      <a href="./jpg-to-pdf.html" data-en="JPG → PDF" data-ko="JPG → PDF">JPG → PDF</a><a href="./pdf-to-jpg.html" data-en="PDF → JPG" data-ko="PDF → JPG">PDF → JPG</a><a href="./heic-to-jpg.html" data-en="HEIC → JPG" data-ko="HEIC → JPG">HEIC → JPG</a><a href="./image-converter.html" data-en="Image converter" data-ko="이미지 변환">Image converter</a><a href="./screen-recorder.html" data-en="Screen recorder" data-ko="화면 녹화">Screen recorder</a>
+      <a href="./about.html" data-en="About" data-ko="소개">About</a>
+      <a href="./privacy.html" data-en="Privacy" data-ko="개인정보">Privacy</a>
+      <a href="./terms.html" data-en="Terms" data-ko="이용약관">Terms</a>
+      <a href="./contact.html" data-en="Contact" data-ko="문의">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> JY File Tools · Operated by JYPLAYGAME</span>
+    <span data-en="100% client-side · No file uploads" data-ko="100% 클라이언트 처리 · 파일 업로드 없음">100% client-side · No file uploads</span>
+  </div>
+</footer>
+<script src="./assets/app.js"></script>
+</body>
+</html>

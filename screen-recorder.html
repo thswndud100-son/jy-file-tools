@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Screen Recorder — No Install, No Watermark, No Upload | JY File Tools</title>
+<meta name="description" content="Record your screen, window or browser tab with mic and system audio in the browser. No install, no watermark, no time limit, 100% on-device. Download WebM or MP4.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://file.jyplaygame.com/screen-recorder.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JY File Tools">
+<meta property="og:title" content="Free Screen Recorder — No Install, No Watermark, No Upload | JY File Tools">
+<meta property="og:description" content="Record your screen, window or browser tab with mic and system audio in the browser. No install, no watermark, no time limit, 100% on-device. Download WebM or MP4.">
+<meta property="og:url" content="https://file.jyplaygame.com/screen-recorder.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Screen Recorder — No Install, No Watermark, No Upload | JY File Tools">
+<meta name="twitter:description" content="Record your screen, window or browser tab with mic and system audio in the browser. No install, no watermark, no time limit, 100% on-device. Download WebM or MP4.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%232563eb'/%3E%3Cpath d='M19 15h17l9 9v25a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V18a3 3 0 0 1 3-3z' fill='%23fff'/%3E%3Cpath d='M36 15v9h9' fill='%23c9dafd'/%3E%3Cpath d='M24 32h16M24 39h11' stroke='%232563eb' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<script>try{if(localStorage.getItem('jyfile-lang')==='ko')document.documentElement.lang='ko';}catch(e){}</script>
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free Screen Recorder",
+  "description": "Free browser screen recorder with microphone and system/tab audio. No install, no watermark, no upload — records WebM or MP4 on your device.",
+  "url": "https://file.jyplaygame.com/screen-recorder.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any (modern web browser)",
+  "browserRequirements": "Requires JavaScript. Runs fully in the browser.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "JYPLAYGAME"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://file.jyplaygame.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Screen Recorder",
+      "item": "https://file.jyplaygame.com/screen-recorder.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this screen recorder really free, with no watermark or time limit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Recording, pausing and downloading are free and unlimited. Nothing is added to the video — no watermark, no intro, no time limit beyond your device's memory and free disk space."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my recording uploaded to a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The recorder uses the browser's built-in MediaRecorder API. Video and audio are captured and kept in your browser memory, and the finished file is created and downloaded directly on your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I record system audio or a browser tab's audio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, in Chrome and Edge. When you click Start recording, the browser asks what to share — choose a tab and tick \"Share tab audio\", or choose the entire screen and tick \"Share system audio\" (on Windows). Firefox and Safari capture video only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What video format is the recording saved in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The recorder prefers WebM (VP9 or VP8 video with Opus audio), which every Chromium-based browser plays. If your browser offers MP4 recording (for example Safari), MP4 is offered in the format menu as well."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I record my screen on a phone or tablet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Screen capture through the browser is supported on desktop browsers. On iPhone and Android, use the device's built-in screen recording feature instead — mobile browsers either do not offer screen capture or limit it to the browser itself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I record just one window or browser tab?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When the sharing dialog opens, pick the Window or Chrome Tab tab at the top of the dialog instead of Entire screen. Only that window or tab will be recorded, and its audio can be included when you share a tab."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="JY File Tools home">
+      <span class="brand-mark" aria-hidden="true">JY</span>
+      <span>File Tools<small>by JYPLAYGAME · 100% on-device</small></span>
+    </a>
+    <div class="header-right">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="한국어로 전환">한국어</button>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation"><a href="./index.html" data-en="Home" data-ko="홈">Home</a><a href="./jpg-to-pdf.html" data-en="JPG → PDF" data-ko="JPG → PDF">JPG → PDF</a><a href="./pdf-to-jpg.html" data-en="PDF → JPG" data-ko="PDF → JPG">PDF → JPG</a><a href="./heic-to-jpg.html" data-en="HEIC → JPG" data-ko="HEIC → JPG">HEIC → JPG</a><a href="./image-converter.html" data-en="Image converter" data-ko="이미지 변환">Image converter</a><a href="./screen-recorder.html" aria-current="page" data-en="Screen recorder" data-ko="화면 녹화">Screen recorder</a></nav>
+  </div>
+</header>
+<main id="main" class="container tool-shell">
+  <div class="tool-head">
+    <div class="eyebrow"><span class="dot" aria-hidden="true"></span> <span class="i18n-en">100% on-device tool · zero upload</span><span class="i18n-ko">100% 온디바이스 도구 · 업로드 0</span></div>
+    <h1><span class="i18n-en">Free Screen Recorder — No Install, No Watermark, No Upload</span><span class="i18n-ko">무료 화면 녹화기 — 설치 없음, 워터마크 없음, 업로드 없음</span></h1>
+    <p class="lede"><span class="i18n-en">Record your screen, a window or a browser tab with microphone and system audio right in your browser. No install, no watermark, no time limit — download WebM or MP4 instantly.</span><span class="i18n-ko">화면·창·브라우저 탭을 마이크·시스템 소리와 함께 브라우저에서 바로 녹화합니다. 설치 없음, 워터마크 없음, 시간 제한 없음 — WebM 또는 MP4로 즉시 다운로드.</span></p>
+    <p class="trust-line">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-2.9 8.1-7 10-4.1-1.9-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      <span><strong data-en="Your files never leave your device — 0% server upload, no daily limits, no sign-up." data-ko="파일은 기기를 떠나지 않습니다 — 서버 업로드 0%, 일일 제한 없음, 가입 없음.">Your files never leave your device — 0% server upload, no daily limits, no sign-up.</strong></span>
+    </p>
+    <div class="meta-row">
+      <span class="pill ok" data-en="No upload" data-ko="업로드 없음">No upload</span>
+      <span class="pill ok" data-en="Unlimited &amp; free" data-ko="무제한 · 무료">Unlimited &amp; free</span>
+      <span class="pill ok" data-en="No sign-up" data-ko="가입 없음">No sign-up</span>
+      <span class="pill" data-en="Last reviewed: December 2026" data-ko="검토일: 2026년 12월">Last reviewed: December 2026</span>
+    </div>
+  </div>
+
+  <div class="tool-layout">
+    <section class="panel" aria-label="Tool controls">
+    <div class="panel-head">
+      <h2 data-en="1. Recording setup" data-ko="1. 녹화 설정">1. Recording setup</h2>
+      <span class="pill" id="recState" data-en="Idle" data-ko="대기">Idle</span>
+    </div>
+    <div class="field">
+      <label for="format" data-en="Video format" data-ko="영상 형식">Video format</label>
+      <select id="format"></select>
+    </div>
+    <label class="check-row" for="micToggle">
+      <input type="checkbox" id="micToggle">
+      <span><span data-en="Microphone (narrate or speak)" data-ko="마이크 (설명·음성)">Microphone (narrate or speak)</span><br>
+      <span class="hint" style="font-weight:500" data-en="The browser will ask for microphone permission." data-ko="브라우저가 마이크 권한을 요청합니다.">The browser will ask for microphone permission.</span></span>
+    </label>
+    <div class="field" id="micField" style="display:none">
+      <label for="micSelect" data-en="Microphone device" data-ko="마이크 장치">Microphone device</label>
+      <select id="micSelect"><option value="" data-en="Default microphone" data-ko="기본 마이크">Default microphone</option></select>
+    </div>
+    <label class="check-row" for="sysAudio">
+      <input type="checkbox" id="sysAudio" checked>
+      <span><span data-en="System / tab audio" data-ko="시스템 / 탭 오디오">System / tab audio</span><br>
+      <span class="hint" style="font-weight:500" data-en="Tick &quot;Share tab audio&quot; or &quot;Share system audio&quot; in the sharing dialog (Chrome &amp; Edge)." data-ko="공유 창에서 '탭 오디오 공유' 또는 '시스템 오디오 공유'를 체크하세요 (Chrome·Edge).">Tick &quot;Share tab audio&quot; or &quot;Share system audio&quot; in the sharing dialog (Chrome &amp; Edge).</span></span>
+    </label>
+
+    <div class="divider"></div>
+    <div class="panel-head">
+      <h2 data-en="2. Record" data-ko="2. 녹화">2. Record</h2>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">
+      <span class="rec-dot" id="recDot" aria-hidden="true"></span>
+      <span class="rec-timer" id="timer">00:00</span>
+    </div>
+    <div class="actions-row" style="margin-top:0">
+      <button class="btn btn-primary" id="startBtn" type="button" data-en="Start recording" data-ko="녹화 시작">Start recording</button>
+      <button class="btn btn-secondary" id="pauseBtn" type="button" disabled data-en="Pause" data-ko="일시정지">Pause</button>
+      <button class="btn btn-secondary" id="stopBtn" type="button" disabled data-en="Stop" data-ko="정지">Stop</button>
+    </div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <p class="note" style="margin-top:10px" data-en="Screen capture requires a desktop browser and a secure HTTPS connection. Recordings stay in this tab's memory until you download them." data-ko="화면 캡처는 데스크톱 브라우저와 HTTPS 연결이 필요합니다. 녹화물은 다운로드할 때까지 이 탭의 메모리에만 있습니다.">Screen capture requires a desktop browser and a secure HTTPS connection. Recordings stay in this tab's memory until you download them.</p>
+    </section>
+    <section class="result-column" aria-label="Results">
+    <div class="result-hero">
+      <div class="label" data-en="Recording" data-ko="녹화">Recording</div>
+      <div class="big" id="resultTitle" data-en="Ready to record" data-ko="녹화 준비 완료">Ready to record</div>
+      <div class="sub" id="resultSub" data-en="Press Start recording, choose a screen, window or tab, and record without installing anything." data-ko="'녹화 시작'을 누르고 화면·창·탭을 고르세요. 설치 없이 녹화됩니다.">Press Start recording, choose a screen, window or tab, and record without installing anything.</div>
+      <div class="actions-row">
+        <button class="btn btn-success" id="downloadBtn" type="button" disabled data-en="Download recording" data-ko="녹화물 다운로드">Download recording</button>
+        <button class="btn btn-secondary" id="resetBtn" type="button" disabled data-en="New recording" data-ko="새로 녹화">New recording</button>
+      </div>
+    </div>
+    <div class="video-frame">
+      <video id="preview" controls playsinline muted></video>
+    </div>
+    <div class="stat-grid">
+      <div class="stat"><div class="label" data-en="Duration" data-ko="길이">Duration</div><div class="value" id="statDur">—</div><div class="note" data-en="Recorded time" data-ko="녹화 시간">Recorded time</div></div>
+      <div class="stat"><div class="label" data-en="File size" data-ko="파일 크기">File size</div><div class="value" id="statSize">—</div><div class="note" data-en="In your browser memory" data-ko="브라우저 메모리 내">In your browser memory</div></div>
+      <div class="stat"><div class="label" data-en="Format" data-ko="형식">Format</div><div class="value" id="statFormat" style="font-size:1rem">—</div><div class="note" data-en="Selected at start" data-ko="시작 시 선택">Selected at start</div></div>
+    </div>
+    <div class="table-card">
+      <div class="table-head">
+        <div>
+          <h3 data-en="Why record in the browser?" data-ko="브라우저 녹화의 장점">Why record in the browser?</h3>
+          <p class="table-sub" data-en="No installer, no account, no upload, no watermark." data-ko="설치 없음, 계정 없음, 업로드 없음, 워터마크 없음.">No installer, no account, no upload, no watermark.</p>
+        </div>
+      </div>
+      <ul class="feature-list">
+        <li data-en="Record the entire screen, a single window, or one browser tab" data-ko="전체 화면, 창 하나, 브라우저 탭 하나를 녹화">Record the entire screen, a single window, or one browser tab</li>
+        <li data-en="Add microphone narration and system/tab audio together" data-ko="마이크 설명과 시스템·탭 오디오를 함께 담기">Add microphone narration and system/tab audio together</li>
+        <li data-en="Pause and resume without splitting the file" data-ko="파일을 나누지 않고 일시정지·재개">Pause and resume without splitting the file</li>
+        <li data-en="Nothing is uploaded — the video exists only on your device" data-ko="업로드 없음 — 영상은 기기에만 존재">Nothing is uploaded — the video exists only on your device</li>
+      </ul>
+    </div>
+    </section>
+  </div>
+
+  <section class="guide">
+    <div class="guide-grid">
+      <article class="prose">
+        <div class="i18n-en"><h2>How to record your screen in the browser — no install, no watermark</h2>
+<p>Recording a short demo, a lecture slide walkthrough, a bug report or a game clip usually means installing a screen recorder, creating an account and then discovering a watermark in the corner of the video. This page does the job with nothing but your browser: it uses the built-in screen capture and MediaRecorder APIs to record your screen, a single window or one browser tab, together with your microphone and/or system audio, and saves the result straight to your device.</p>
+<h3>Step by step</h3>
+<ol>
+<li><strong>Choose your audio.</strong> Tick Microphone to narrate, and keep System / tab audio on if you want the sound from the shared screen or tab. You can also record silently with both off.</li>
+<li><strong>Pick a format.</strong> WebM (VP9 + Opus) is the recommended default with the best quality-to-size ratio. MP4 appears if your browser supports recording it directly.</li>
+<li><strong>Press Start recording.</strong> In the dialog that appears, choose Entire screen, Window or Chrome Tab, and tick the audio option if you want sound from that source. On Chrome and Edge you can share a tab with its audio.</li>
+<li><strong>Pause or stop, then download.</strong> Pause skips a part you do not need; Stop finishes the recording. A preview appears and a Download button saves the file (WebM or MP4) with no watermark.</li>
+</ol>
+<h3>Tips for clean recordings</h3>
+<p>Choose a Window or Tab instead of the entire screen to keep notifications and other apps out of the video. Chrome tabs drop below 1 fps when hidden, so keep the shared tab visible while recording. Longer recordings use more memory — a few minutes of Full HD video is typically 20–60 MB. If you want a smaller file afterwards, you can convert frames or trim with other tools, but for most purposes the direct WebM/MP4 download is ready to share.</p>
+<h3>Privacy and requirements</h3>
+<p>Your screen and voice are never sent to a server: the recording exists only in your browser tab until you save it, and it disappears if you close the tab without downloading. Screen capture needs a desktop browser (Chrome, Edge, Firefox, Safari) and a secure HTTPS connection. Microphone capture requires your permission the first time.</p></div><div class="i18n-ko"><h2>브라우저에서 바로 화면 녹화 — 설치 없음, 워터마크 없음</h2>
+<p>짧은 시연, 강의 슬라이드 설명, 버그 제보, 게임 클립을 녹화하려면 보통 화면 녹화 프로그램을 설치하고 계정을 만든 뒤, 영상 구석의 워터마크를 발견하게 됩니다. 이 페이지는 브라우저만으로 끝냅니다. 기본 화면 캡처 API와 MediaRecorder API를 사용해 화면, 창 하나, 브라우저 탭 하나를 마이크나 시스템 소리와 함께 녹화하고, 결과를 기기에 바로 저장합니다.</p>
+<h3>사용 순서</h3>
+<ol>
+<li><strong>소리 선택.</strong> 마이크로 설명하려면 '마이크'를 체크하고, 공유 화면·탭의 소리를 담으려면 '시스템 / 탭 오디오'를 켜 두세요. 둘 다 끄면 무음으로 녹화합니다.</li>
+<li><strong>형식 선택.</strong> WebM(VP9 + Opus)이 화질 대비 용량이 가장 좋아 추천 기본값입니다. 브라우저가 직접 녹화를 지원하면 MP4도 나타납니다.</li>
+<li><strong>녹화 시작.</strong> 뜨는 창에서 '전체 화면', '창', 'Chrome 탭' 중 하나를 고르고, 소리가 필요하면 오디오 공유를 체크하세요. Chrome·Edge에서는 탭을 탭 소리와 함께 공유할 수 있습니다.</li>
+<li><strong>일시정지·정지 후 다운로드.</strong> 일시정지는 필요 없는 부분을 건너뛰고, 정지는 녹화를 끝냅니다. 미리보기가 나타나고, 다운로드 버튼으로 워터마크 없는 WebM·MP4 파일을 저장합니다.</li>
+</ol>
+<h3>깔끔한 녹화 팁</h3>
+<p>알림과 다른 앱이 영상에 들어오지 않게 하려면 전체 화면 대신 '창'이나 '탭'을 고르세요. Chrome 탭은 숨겨지면 초당 1프레임 아래로 떨어지므로 녹화 중에는 공유한 탭을 보이게 두세요. 녹화가 길수록 메모리를 더 쓰며, Full HD 기준 몇 분이면 보통 20~60 MB입니다.</p>
+<h3>개인정보와 요구 사항</h3>
+<p>화면과 음성은 서버로 전송되지 않습니다. 녹화물은 저장하기 전까지 브라우저 탭 안에만 있고, 다운로드하지 않고 탭을 닫으면 사라집니다. 화면 캡처는 데스크톱 브라우저(Chrome, Edge, Firefox, Safari)와 보안 HTTPS 연결이 필요하며, 마이크는 처음 한 번 권한 허용이 필요합니다.</p></div>
+        <h2 id="faq"><span class="i18n-en">Frequently asked questions</span><span class="i18n-ko">자주 묻는 질문</span></h2>
+        <div class="faq"><details><summary><span class="i18n-en">Is this screen recorder really free, with no watermark or time limit?</span><span class="i18n-ko">이 화면 녹화기는 정말 무료이고 워터마크·시간 제한이 없나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Yes. Recording, pausing and downloading are free and unlimited. Nothing is added to the video — no watermark, no intro, no time limit beyond your device's memory and free disk space.</p></div><div class="i18n-ko"><p>네. 녹화·일시정지·다운로드가 무료이고 무제한입니다. 영상에 워터마크, 인트로 같은 것이 전혀 들어가지 않으며, 기기 메모리와 저장 공간 외의 시간 제한도 없습니다.</p></div></div></details><details><summary><span class="i18n-en">Is my recording uploaded to a server?</span><span class="i18n-ko">녹화물이 서버로 업로드되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>No. The recorder uses the browser's built-in MediaRecorder API. Video and audio are captured and kept in your browser memory, and the finished file is created and downloaded directly on your device.</p></div><div class="i18n-ko"><p>아니요. 브라우저 기본 MediaRecorder API를 사용합니다. 영상과 소리는 브라우저 메모리에서만 캡처·보관되며, 완성된 파일은 기기에서 직접 생성·다운로드됩니다.</p></div></div></details><details><summary><span class="i18n-en">Can I record system audio or a browser tab's audio?</span><span class="i18n-ko">시스템 소리나 브라우저 탭 소리를 녹화할 수 있나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Yes, in Chrome and Edge. When you click Start recording, the browser asks what to share — choose a tab and tick "Share tab audio", or choose the entire screen and tick "Share system audio" (on Windows). Firefox and Safari capture video only.</p></div><div class="i18n-ko"><p>Chrome·Edge에서는 가능합니다. 녹화 시작을 누르면 브라우저가 공유 대상을 묻습니다. 탭을 고르고 '탭 오디오 공유'를 체크하거나, 전체 화면을 고르고 '시스템 오디오 공유'(윈도우)를 체크하세요. Firefox·Safari는 영상만 캡처합니다.</p></div></div></details><details><summary><span class="i18n-en">What video format is the recording saved in?</span><span class="i18n-ko">녹화물은 어떤 형식으로 저장되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>The recorder prefers WebM (VP9 or VP8 video with Opus audio), which every Chromium-based browser plays. If your browser offers MP4 recording (for example Safari), MP4 is offered in the format menu as well.</p></div><div class="i18n-ko"><p>Chromium 계열 브라우저에서 모두 재생되는 WebM(VP9/VP8 영상 + Opus 소리)을 우선 사용합니다. 브라우저가 MP4 녹화를 지원하면(Safari 등) 형식 메뉴에 MP4도 표시됩니다.</p></div></div></details><details><summary><span class="i18n-en">Can I record my screen on a phone or tablet?</span><span class="i18n-ko">휴대폰이나 태블릿에서 화면 녹화가 되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Screen capture through the browser is supported on desktop browsers. On iPhone and Android, use the device's built-in screen recording feature instead — mobile browsers either do not offer screen capture or limit it to the browser itself.</p></div><div class="i18n-ko"><p>브라우저를 통한 화면 캡처는 데스크톱 브라우저에서 지원됩니다. 아이폰·안드로이드에서는 기기 기본 화면 녹화 기능을 사용하세요. 모바일 브라우저는 화면 캡처를 제공하지 않거나 브라우저 자체로 제한합니다.</p></div></div></details><details><summary><span class="i18n-en">How do I record just one window or browser tab?</span><span class="i18n-ko">창 하나나 브라우저 탭 하나만 녹화하려면?</span></summary><div class="faq-a"><div class="i18n-en"><p>When the sharing dialog opens, pick the Window or Chrome Tab tab at the top of the dialog instead of Entire screen. Only that window or tab will be recorded, and its audio can be included when you share a tab.</p></div><div class="i18n-ko"><p>공유 선택 창이 열리면 '전체 화면' 대신 상단의 '창' 또는 'Chrome 탭'을 고르세요. 그 창·탭만 녹화되며, 탭을 공유할 때는 해당 탭 소리도 포함할 수 있습니다.</p></div></div></details></div>
+        <div class="disclaimer"><div class="i18n-en"><strong>Privacy note:</strong> This tool runs entirely in your browser. Files you select are read locally and are never uploaded, stored, or shared by JY File Tools. Close the tab to clear everything from memory.</div><div class="i18n-ko"><strong>개인정보 안내:</strong> 이 도구는 전적으로 브라우저에서 실행됩니다. 선택한 파일은 로컬에서만 읽히며 JY File Tools가 업로드·저장·공유하지 않습니다. 탭을 닫으면 메모리에서 모두 지워집니다.</div></div>
+      </article>
+      <aside class="guide-aside">
+        
+<div class="aside-card dark">
+  <h3 data-en="Nothing leaves your browser" data-ko="브라우저를 떠나는 것은 없습니다">Nothing leaves your browser</h3>
+  <p data-en="Screen, tab and microphone capture use the browser's native MediaRecorder. No installer, no account, no upload, no watermark." data-ko="화면·탭·마이크 캡처에 브라우저 기본 MediaRecorder를 사용합니다. 설치, 계정, 업로드, 워터마크가 없습니다."></p>
+</div>
+<div class="aside-card">
+  <h3 data-en="Recording tips" data-ko="녹화 팁">Recording tips</h3>
+  <ul>
+    <li data-en="Tab share + Share tab audio = cleanest demo audio" data-ko="탭 공유 + 탭 오디오 공유 = 가장 깔끔한 데모 소리">Tab share + Share tab audio = cleanest demo audio</li>
+    <li data-en="Pick Window to hide notifications" data-ko="알림을 숨기려면 창 선택">Pick Window to hide notifications</li>
+    <li data-en="1080p30 is plenty; 4K recordings get large fast" data-ko="1080p30이면 충분, 4K는 금방 커집니다">1080p30 is plenty; 4K recordings get large fast</li>
+  </ul>
+</div>
+<div class="aside-card">
+  <h3 data-en="Other tools" data-ko="다른 도구">Other tools</h3>
+  <ul>
+    <li><a href="./jpg-to-pdf.html">JPG to PDF</a></li>
+    <li><a href="./pdf-to-jpg.html">PDF to JPG</a></li>
+    <li><a href="./heic-to-jpg.html">HEIC to JPG</a></li>
+    <li><a href="./image-converter.html">Image converter</a></li>
+  </ul>
+</div>
+      </aside>
+    </div>
+  </section>
+</main>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var mediaRecorder = null;
+  var displayStream = null, micStream = null, audioCtx = null, mixDest = null;
+  var chunks = [];
+  var recordedBlob = null, recordedUrl = null;
+  var timerId = null, startTs = 0, pausedTotal = 0, pauseTs = 0;
+  var state = 'idle';
+  var selectedMime = '';
+  var lastDurMs = 0;
+  var lastExt = 'webm';
+
+  var CANDIDATES = [
+    { mime: 'video/webm;codecs=vp9,opus', en: 'WebM — VP9 + Opus (recommended)', ko: 'WebM — VP9 + Opus (추천)', ext: 'webm' },
+    { mime: 'video/webm;codecs=vp8,opus', en: 'WebM — VP8 + Opus (compatible)', ko: 'WebM — VP8 + Opus (호환)', ext: 'webm' },
+    { mime: 'video/mp4;codecs=avc1.42E01E,mp4a.40.2', en: 'MP4 — H.264 + AAC', ko: 'MP4 — H.264 + AAC', ext: 'mp4' },
+    { mime: 'video/mp4', en: 'MP4', ko: 'MP4', ext: 'mp4' },
+    { mime: 'video/webm', en: 'WebM', ko: 'WebM', ext: 'webm' }
+  ];
+
+  function setStatus(msg, cls) {
+    var el = $('status');
+    el.textContent = msg || '';
+    el.className = 'status' + (cls ? ' ' + cls : '');
+  }
+  function fmtTime(ms) {
+    var s = Math.floor(ms / 1000);
+    var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+    var p = function (n) { return String(n).padStart(2, '0'); };
+    return h ? (h + ':' + p(m) + ':' + p(sec)) : (p(m) + ':' + p(sec));
+  }
+  function supported() {
+    return !!(navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia && window.MediaRecorder);
+  }
+  function buildFormats() {
+    var sel = $('format');
+    sel.innerHTML = '';
+    var k = document.documentElement.lang === 'ko' ? 'ko' : 'en';
+    var added = [];
+    CANDIDATES.forEach(function (c) {
+      if (!window.MediaRecorder || !MediaRecorder.isTypeSupported || MediaRecorder.isTypeSupported(c.mime)) {
+        if (added.indexOf(c.ext) >= 0 && added.length >= 2) return;
+        var o = document.createElement('option');
+        o.value = c.mime;
+        o.textContent = c[k];
+        o.dataset.en = c.en; o.dataset.ko = c.ko;
+        sel.appendChild(o);
+        added.push(c.ext);
+      }
+    });
+    if (!sel.options.length) {
+      var o2 = document.createElement('option');
+      o2.value = ''; o2.textContent = 'Default'; sel.appendChild(o2);
+    }
+    selectedMime = sel.value;
+  }
+  function updateButtons() {
+    $('startBtn').disabled = state !== 'idle' || !supported();
+    $('pauseBtn').disabled = !(state === 'recording' || state === 'paused');
+    $('stopBtn').disabled = !(state === 'recording' || state === 'paused');
+    $('pauseBtn').textContent = state === 'paused' ? T('Resume', '재개') : T('Pause', '일시정지');
+    $('recDot').classList.toggle('blink', state === 'recording');
+    var pill = $('recState');
+    if (state === 'recording') { pill.textContent = T('Recording', '녹화 중'); pill.className = 'pill bad'; }
+    else if (state === 'paused') { pill.textContent = T('Paused', '일시정지'); pill.className = 'pill warn'; }
+    else if (state === 'done') { pill.textContent = T('Saved in memory', '메모리에 저장됨'); pill.className = 'pill ok'; }
+    else { pill.textContent = T('Idle', '대기'); pill.className = 'pill'; }
+  }
+  function tick() {
+    if (state !== 'recording' && state !== 'paused') return;
+    var now = Date.now();
+    var elapsed = (state === 'paused' ? pauseTs : now) - startTs - pausedTotal;
+    $('timer').textContent = fmtTime(elapsed);
+    lastDurMs = elapsed;
+  }
+  function startTimer() {
+    if (timerId) clearInterval(timerId);
+    timerId = setInterval(tick, 250);
+    tick();
+  }
+  function stopTimer() {
+    if (timerId) clearInterval(timerId);
+    timerId = null;
+  }
+  function cleanupStreams() {
+    if (displayStream) { displayStream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} }); displayStream = null; }
+    if (micStream) { micStream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} }); micStream = null; }
+    if (audioCtx) { try { audioCtx.close(); } catch (e) {} audioCtx = null; }
+    mixDest = null;
+  }
+  function resetPreview() {
+    var v = $('preview');
+    try { v.pause(); } catch (e) {}
+    v.srcObject = null;
+    v.removeAttribute('src');
+    try { v.load(); } catch (e) {}
+    if (recordedUrl) { URL.revokeObjectURL(recordedUrl); recordedUrl = null; }
+  }
+
+  async function loadMicDevices() {
+    try {
+      var tmp = await navigator.mediaDevices.getUserMedia({ audio: true });
+      var devices = await navigator.mediaDevices.enumerateDevices();
+      var sel = $('micSelect');
+      sel.innerHTML = '';
+      var def = document.createElement('option');
+      def.value = ''; def.textContent = T('Default microphone', '기본 마이크'); sel.appendChild(def);
+      devices.filter(function (d) { return d.kind === 'audioinput'; }).forEach(function (d, i) {
+        var o = document.createElement('option');
+        o.value = d.deviceId;
+        o.textContent = d.label || (T('Microphone ', '마이크 ') + (i + 1));
+        sel.appendChild(o);
+      });
+      tmp.getTracks().forEach(function (t) { t.stop(); });
+      $('micField').style.display = '';
+      return true;
+    } catch (err) {
+      $('micToggle').checked = false;
+      $('micField').style.display = 'none';
+      setStatus(T('Microphone permission was not granted: ', '마이크 권한이 허용되지 않았습니다: ') + (err && err.name ? err.name : err), 'err');
+      return false;
+    }
+  }
+
+  $('micToggle').addEventListener('change', async function () {
+    if ($('micToggle').checked) {
+      setStatus(T('Requesting microphone permission…', '마이크 권한을 요청하는 중…'));
+      if (await loadMicDevices()) setStatus(T('Microphone ready — pick a device or keep the default.', '마이크 준비 완료 — 장치를 고르거나 기본값을 사용하세요.'), 'ok');
+    } else {
+      $('micField').style.display = 'none';
+    }
+  });
+  $('format').addEventListener('change', function () { selectedMime = $('format').value; });
+
+  $('startBtn').addEventListener('click', async function () {
+    if (state !== 'idle') return;
+    if (!supported()) {
+      setStatus(T('This browser cannot capture the screen. Use a desktop browser over HTTPS.', '이 브라우저는 화면을 캡처할 수 없습니다. HTTPS에서 데스크톱 브라우저를 사용하세요.'), 'err');
+      return;
+    }
+    $('startBtn').disabled = true;
+    setStatus(T('Choose what to share in the browser dialog…', '브라우저 창에서 공유할 대상을 선택하세요…'));
+    var wantSys = $('sysAudio').checked;
+    try {
+      displayStream = await navigator.mediaDevices.getDisplayMedia({
+        video: { frameRate: { ideal: 30 } },
+        audio: wantSys
+      });
+    } catch (err) {
+      cleanupStreams();
+      state = 'idle'; updateButtons();
+      setStatus(T('Screen sharing was cancelled or blocked: ', '화면 공유가 취소되었거나 차단되었습니다: ') + (err && err.message ? err.message : err), 'err');
+      return;
+    }
+    try {
+      if ($('micToggle').checked) {
+        var devId = $('micSelect').value;
+        micStream = await navigator.mediaDevices.getUserMedia({ audio: devId ? { deviceId: { exact: devId } } : true });
+      }
+    } catch (err) {
+      cleanupStreams();
+      state = 'idle'; updateButtons();
+      setStatus(T('Could not access the microphone: ', '마이크에 접근할 수 없습니다: ') + (err && err.message ? err.message : err), 'err');
+      return;
+    }
+
+    var tracks = displayStream.getVideoTracks().slice();
+    var sysTracks = displayStream.getAudioTracks();
+    if (sysTracks.length || micStream) {
+      try {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        mixDest = audioCtx.createMediaStreamDestination();
+        if (sysTracks.length) audioCtx.createMediaStreamSource(new MediaStream(sysTracks)).connect(mixDest);
+        if (micStream) audioCtx.createMediaStreamSource(micStream).connect(mixDest);
+        tracks = tracks.concat(mixDest.stream.getAudioTracks());
+      } catch (e) { console.warn('audio mix failed', e); }
+    }
+    var combined = new MediaStream(tracks);
+    var chosen = $('format').value;
+    var opts = { videoBitsPerSecond: 5000000, audioBitsPerSecond: 128000 };
+    if (chosen) opts.mimeType = chosen;
+    try {
+      mediaRecorder = new MediaRecorder(combined, opts);
+    } catch (e) {
+      try { mediaRecorder = new MediaRecorder(combined); } catch (e2) {
+        cleanupStreams();
+        state = 'idle'; updateButtons();
+        setStatus(T('MediaRecorder is not available: ', 'MediaRecorder를 사용할 수 없습니다: ') + e2.message, 'err');
+        return;
+      }
+    }
+    selectedMime = mediaRecorder.mimeType || chosen || 'video/webm';
+    lastExt = /mp4/i.test(selectedMime) ? 'mp4' : 'webm';
+
+    chunks = [];
+    recordedBlob = null;
+    resetPreview();
+    $('downloadBtn').disabled = true;
+    $('resetBtn').disabled = true;
+    $('statSize').textContent = '—';
+    $('statDur').textContent = '—';
+    $('statFormat').textContent = lastExt.toUpperCase();
+    $('resultTitle').textContent = T('Recording…', '녹화 중…');
+    $('resultSub').textContent = T('You can pause or stop at any time. Close the share bar in the browser to finish too.', '언제든 일시정지·정지할 수 있습니다. 브라우저의 공유 표시줄에서 중지해도 됩니다.');
+    var v = $('preview');
+    v.srcObject = displayStream;
+    v.controls = false; v.muted = true;
+    try { await v.play(); } catch (e) {}
+
+    mediaRecorder.ondataavailable = function (ev) { if (ev.data && ev.data.size) chunks.push(ev.data); };
+    mediaRecorder.onstop = function () {
+      recordedBlob = new Blob(chunks, { type: (selectedMime.split(';')[0] || 'video/webm') });
+      chunks = [];
+      stopTimer();
+      cleanupStreams();
+      state = 'done';
+      updateButtons();
+      resetPreview();
+      recordedUrl = URL.createObjectURL(recordedBlob);
+      v.src = recordedUrl; v.controls = true; v.muted = false;
+      $('statSize').textContent = JY.formatBytes(recordedBlob.size);
+      $('statDur').textContent = fmtTime(lastDurMs);
+      $('statFormat').textContent = lastExt.toUpperCase();
+      $('downloadBtn').disabled = false;
+      $('resetBtn').disabled = false;
+      $('timer').textContent = fmtTime(lastDurMs);
+      $('resultTitle').textContent = T('Recording ready', '녹화 준비 완료');
+      $('resultSub').textContent = T(fmtTime(lastDurMs) + ' · ' + JY.formatBytes(recordedBlob.size) + ' · stays in your browser memory', fmtTime(lastDurMs) + ' · ' + JY.formatBytes(recordedBlob.size) + ' · 브라우저 메모리에 보관');
+      setStatus(T('Recording finished — press Download recording. Nothing was uploaded.', '녹화가 끝났습니다 — 녹화물 다운로드를 누르세요. 업로드된 내용은 없습니다.'), 'ok');
+    };
+
+    var vt = displayStream.getVideoTracks()[0];
+    if (vt) vt.addEventListener('ended', function () {
+      if (state === 'recording' || state === 'paused') stopRecording();
+    });
+
+    mediaRecorder.start(1000);
+    startTs = Date.now(); pausedTotal = 0; pauseTs = 0; lastDurMs = 0;
+    state = 'recording';
+    updateButtons();
+    startTimer();
+    setStatus(T('Recording in progress. Everything stays on this device.', '녹화 중입니다. 모든 내용은 이 기기에만 머뭅니다.'), 'ok');
+  });
+
+  function stopRecording() {
+    if (!mediaRecorder) return;
+    if (state === 'paused') { pausedTotal += Date.now() - pauseTs; }
+    try { if (mediaRecorder.state !== 'inactive') mediaRecorder.stop(); } catch (e) {}
+  }
+  $('stopBtn').addEventListener('click', stopRecording);
+  $('pauseBtn').addEventListener('click', function () {
+    if (!mediaRecorder) return;
+    if (state === 'recording') {
+      try { mediaRecorder.pause(); } catch (e) { return; }
+      pauseTs = Date.now();
+      state = 'paused'; updateButtons();
+      setStatus(T('Paused — press Resume to continue.', '일시정지됨 — 계속하려면 재개를 누르세요.'));
+    } else if (state === 'paused') {
+      try { mediaRecorder.resume(); } catch (e) { return; }
+      pausedTotal += Date.now() - pauseTs;
+      state = 'recording'; updateButtons();
+      setStatus(T('Recording resumed.', '녹화를 다시 시작했습니다.'), 'ok');
+    }
+  });
+
+  $('downloadBtn').addEventListener('click', function () {
+    if (!recordedBlob) return;
+    JY.downloadBlob(recordedBlob, 'jy-screen-recording-' + JY.timestamp() + '.' + lastExt);
+  });
+  $('resetBtn').addEventListener('click', function () {
+    if (state === 'recording' || state === 'paused') return;
+    recordedBlob = null;
+    lastDurMs = 0;
+    resetPreview();
+    state = 'idle';
+    updateButtons();
+    $('downloadBtn').disabled = true;
+    $('resetBtn').disabled = true;
+    $('timer').textContent = '00:00';
+    $('statDur').textContent = '—';
+    $('statSize').textContent = '—';
+    $('statFormat').textContent = '—';
+    $('resultTitle').textContent = T('Ready to record', '녹화 준비 완료');
+    $('resultSub').textContent = T('Press Start recording, choose a screen, window or tab, and record without installing anything.',
+      "'녹화 시작'을 누르고 화면·창·탭을 고르세요. 설치 없이 녹화됩니다.");
+    setStatus('');
+  });
+
+  document.addEventListener('jyfile:lang', function () {
+    buildFormats();
+    updateButtons();
+    if (state === 'idle') {
+      $('resultTitle').textContent = T('Ready to record', '녹화 준비 완료');
+      $('resultSub').textContent = T('Press Start recording, choose a screen, window or tab, and record without installing anything.',
+        "'녹화 시작'을 누르고 화면·창·탭을 고르세요. 설치 없이 녹화됩니다.");
+    }
+  });
+
+  buildFormats();
+  if (!supported()) {
+    setStatus(T('Screen capture is not available in this browser. Use a desktop browser (Chrome, Edge, Firefox or Safari) over HTTPS.', '이 브라우저에서는 화면 캡처를 사용할 수 없습니다. HTTPS에서 데스크톱 브라우저(Chrome, Edge, Firefox, Safari)를 사용하세요.'), 'err');
+  }
+  updateButtons();
+});
+</script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">JY</span><span>File Tools<small>by JYPLAYGAME</small></span></a>
+      <p data-en="Free on-device file tools. Your files never leave your device — 0% server upload, no daily limits, no sign-up. Operated by JYPLAYGAME." data-ko="무료 온디바이스 파일 도구. 파일은 기기를 떠나지 않습니다 — 서버 업로드 0%, 일일 제한 없음, 가입 없음. JYPLAYGAME 운영.">Free on-device file tools. Your files never leave your device — 0% server upload, no daily limits, no sign-up. Operated by JYPLAYGAME.</p>
+      <p class="small" style="margin-top:6px">More from JYPLAYGAME: <a href="https://tools.jyplaygame.com/">JY Tools</a> · <a href="https://payoff.jyplaygame.com/">JY Payoff</a></p>
+    </div>
+    <div class="footer-links">
+      <a href="./jpg-to-pdf.html" data-en="JPG → PDF" data-ko="JPG → PDF">JPG → PDF</a><a href="./pdf-to-jpg.html" data-en="PDF → JPG" data-ko="PDF → JPG">PDF → JPG</a><a href="./heic-to-jpg.html" data-en="HEIC → JPG" data-ko="HEIC → JPG">HEIC → JPG</a><a href="./image-converter.html" data-en="Image converter" data-ko="이미지 변환">Image converter</a><a href="./screen-recorder.html" data-en="Screen recorder" data-ko="화면 녹화">Screen recorder</a>
+      <a href="./about.html" data-en="About" data-ko="소개">About</a>
+      <a href="./privacy.html" data-en="Privacy" data-ko="개인정보">Privacy</a>
+      <a href="./terms.html" data-en="Terms" data-ko="이용약관">Terms</a>
+      <a href="./contact.html" data-en="Contact" data-ko="문의">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> JY File Tools · Operated by JYPLAYGAME</span>
+    <span data-en="100% client-side · No file uploads" data-ko="100% 클라이언트 처리 · 파일 업로드 없음">100% client-side · No file uploads</span>
+  </div>
+</footer>
+<script src="./assets/app.js"></script>
+</body>
+</html>

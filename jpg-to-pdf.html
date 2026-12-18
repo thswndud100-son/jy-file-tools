@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JPG to PDF Converter — Free, Private, No Upload | JY File Tools</title>
+<meta name="description" content="Convert JPG, PNG and WebP images to PDF in your browser. Reorder pages, choose A4/Letter/Fit, add margins. 100% on-device: no upload, no sign-up, no limits.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://file.jyplaygame.com/jpg-to-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JY File Tools">
+<meta property="og:title" content="JPG to PDF Converter — Free, Private, No Upload | JY File Tools">
+<meta property="og:description" content="Convert JPG, PNG and WebP images to PDF in your browser. Reorder pages, choose A4/Letter/Fit, add margins. 100% on-device: no upload, no sign-up, no limits.">
+<meta property="og:url" content="https://file.jyplaygame.com/jpg-to-pdf.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JPG to PDF Converter — Free, Private, No Upload | JY File Tools">
+<meta name="twitter:description" content="Convert JPG, PNG and WebP images to PDF in your browser. Reorder pages, choose A4/Letter/Fit, add margins. 100% on-device: no upload, no sign-up, no limits.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%232563eb'/%3E%3Cpath d='M19 15h17l9 9v25a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V18a3 3 0 0 1 3-3z' fill='%23fff'/%3E%3Cpath d='M36 15v9h9' fill='%23c9dafd'/%3E%3Cpath d='M24 32h16M24 39h11' stroke='%232563eb' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<script>try{if(localStorage.getItem('jyfile-lang')==='ko')document.documentElement.lang='ko';}catch(e){}</script>
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "JPG to PDF Converter",
+  "description": "Free on-device JPG, PNG and WebP to PDF converter with reordering, A4/Letter/Fit page sizes and margins. No upload.",
+  "url": "https://file.jyplaygame.com/jpg-to-pdf.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any (modern web browser)",
+  "browserRequirements": "Requires JavaScript. Runs fully in the browser.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "JYPLAYGAME"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://file.jyplaygame.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "JPG to PDF",
+      "item": "https://file.jyplaygame.com/jpg-to-pdf.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this JPG to PDF converter really free and unlimited?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can convert as many images as you like, as many times as you like, with no account, no watermark and no daily quota. The image-to-PDF work happens on your own device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my images uploaded to a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The images are read with your browser's File API, embedded into a PDF with the pdf-lib library, and saved directly from the page. No file data is sent to JY File Tools or anyone else."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I reorder or rotate the pages before creating the PDF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Drag any image card up or down in the list, or use the ↑ and ↓ buttons on each card. The order shown in the list is the exact page order of the generated PDF."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which page size should I choose?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose A4 or US Letter for printing and official documents — the page orientation is picked automatically from each image's shape. Choose Fit to image when you want the PDF page to match the photo exactly, with no white borders."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What image formats can I put into the PDF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "JPG, PNG and WebP are supported directly. JPG and PNG files are embedded as-is, while WebP, GIF and BMP images are first converted to high-quality JPEG inside your browser. HEIC photos should be converted on the HEIC to JPG page first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the converter reduce my image quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not for JPG and PNG: the original image data is embedded in the PDF without recompression. WebP or other formats are re-encoded once at 92% JPEG quality, which is visually lossless for most photos."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="JY File Tools home">
+      <span class="brand-mark" aria-hidden="true">JY</span>
+      <span>File Tools<small>by JYPLAYGAME · 100% on-device</small></span>
+    </a>
+    <div class="header-right">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="한국어로 전환">한국어</button>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation"><a href="./index.html" data-en="Home" data-ko="홈">Home</a><a href="./jpg-to-pdf.html" aria-current="page" data-en="JPG → PDF" data-ko="JPG → PDF">JPG → PDF</a><a href="./pdf-to-jpg.html" data-en="PDF → JPG" data-ko="PDF → JPG">PDF → JPG</a><a href="./heic-to-jpg.html" data-en="HEIC → JPG" data-ko="HEIC → JPG">HEIC → JPG</a><a href="./image-converter.html" data-en="Image converter" data-ko="이미지 변환">Image converter</a><a href="./screen-recorder.html" data-en="Screen recorder" data-ko="화면 녹화">Screen recorder</a></nav>
+  </div>
+</header>
+<main id="main" class="container tool-shell">
+  <div class="tool-head">
+    <div class="eyebrow"><span class="dot" aria-hidden="true"></span> <span class="i18n-en">100% on-device tool · zero upload</span><span class="i18n-ko">100% 온디바이스 도구 · 업로드 0</span></div>
+    <h1><span class="i18n-en">JPG to PDF Converter — Free, Private, No Upload</span><span class="i18n-ko">JPG → PDF 변환기 — 무료, 비공개, 업로드 없음</span></h1>
+    <p class="lede"><span class="i18n-en">Combine JPG, PNG and WebP images into one PDF right in your browser. Drag to reorder pages, pick A4, US Letter or Fit, set margins, and download instantly.</span><span class="i18n-ko">JPG·PNG·WebP 이미지를 브라우저에서 바로 하나의 PDF로 합칩니다. 드래그로 순서를 바꾸고 A4·US Letter·맞춤 크기와 여백을 정해 즉시 다운로드하세요.</span></p>
+    <p class="trust-line">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-2.9 8.1-7 10-4.1-1.9-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      <span><strong data-en="Your files never leave your device — 0% server upload, no daily limits, no sign-up." data-ko="파일은 기기를 떠나지 않습니다 — 서버 업로드 0%, 일일 제한 없음, 가입 없음.">Your files never leave your device — 0% server upload, no daily limits, no sign-up.</strong></span>
+    </p>
+    <div class="meta-row">
+      <span class="pill ok" data-en="No upload" data-ko="업로드 없음">No upload</span>
+      <span class="pill ok" data-en="Unlimited &amp; free" data-ko="무제한 · 무료">Unlimited &amp; free</span>
+      <span class="pill ok" data-en="No sign-up" data-ko="가입 없음">No sign-up</span>
+      <span class="pill" data-en="Last reviewed: December 2026" data-ko="검토일: 2026년 12월">Last reviewed: December 2026</span>
+    </div>
+  </div>
+
+  <div class="tool-layout">
+    <section class="panel" aria-label="Tool controls">
+    <div class="panel-head">
+      <h2 data-en="1. Choose images" data-ko="1. 이미지 선택">1. Choose images</h2>
+      <span class="pill" id="fileCount">0</span>
+    </div>
+    <div class="dropzone" id="dropZone" tabindex="0" role="button" aria-label="Add images">
+      <div class="dz-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+      </div>
+      <div class="dz-title" data-en="Drop images here — or click to browse" data-ko="이미지를 여기로 끌어다 놓거나 클릭해 선택">Drop images here — or click to browse</div>
+      <p class="dz-sub" data-en="JPG · PNG · WebP · multiple files · unlimited" data-ko="JPG · PNG · WebP · 여러 파일 · 무제한">JPG · PNG · WebP · multiple files · unlimited</p>
+      <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/gif,image/bmp,image/*" multiple>
+    </div>
+    <div class="file-list" id="fileList"></div>
+    <p class="note" id="emptyHint" data-en="Drag cards to reorder pages, or use the ↑ ↓ buttons. Files stay in your browser memory only." data-ko="카드를 끌어 순서를 바꾸거나 ↑ ↓ 버튼을 쓰세요. 파일은 브라우저 메모리에만 머뭅니다.">Drag cards to reorder pages, or use the ↑ ↓ buttons. Files stay in your browser memory only.</p>
+
+    <div class="divider"></div>
+    <div class="panel-head">
+      <h2 data-en="2. Page settings" data-ko="2. 페이지 설정">2. Page settings</h2>
+    </div>
+    <div class="opt-grid">
+      <div class="field">
+        <label for="pageSize" data-en="Page size" data-ko="페이지 크기">Page size</label>
+        <select id="pageSize">
+          <option value="a4" data-en="A4 (210 × 297 mm)" data-ko="A4 (210 × 297 mm)">A4 (210 × 297 mm)</option>
+          <option value="letter" data-en="US Letter (8.5 × 11 in)" data-ko="US Letter (8.5 × 11 in)">US Letter (8.5 × 11 in)</option>
+          <option value="fit" data-en="Fit to image" data-ko="이미지에 맞춤">Fit to image</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="orientation" data-en="Orientation" data-ko="방향">Orientation</label>
+        <select id="orientation">
+          <option value="auto" data-en="Auto (per image)" data-ko="자동 (이미지별)">Auto (per image)</option>
+          <option value="portrait" data-en="Portrait" data-ko="세로">Portrait</option>
+          <option value="landscape" data-en="Landscape" data-ko="가로">Landscape</option>
+        </select>
+      </div>
+      <div class="field" style="grid-column: 1 / -1">
+        <label for="margin" data-en="Margin" data-ko="여백">Margin</label>
+        <select id="margin">
+          <option value="0" data-en="None" data-ko="없음">None</option>
+          <option value="10" data-en="Small — 10 mm" data-ko="작게 — 10 mm">Small — 10 mm</option>
+          <option value="20" selected data-en="Medium — 20 mm" data-ko="보통 — 20 mm">Medium — 20 mm</option>
+          <option value="30" data-en="Large — 30 mm" data-ko="넓게 — 30 mm">Large — 30 mm</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="actions-row">
+      <button class="btn btn-primary" id="convertBtn" type="button" disabled data-en="Create PDF" data-ko="PDF 만들기">Create PDF</button>
+      <button class="btn btn-secondary" id="clearBtn" type="button" data-en="Clear all" data-ko="모두 지우기">Clear all</button>
+    </div>
+    <div class="progress" id="progress"><i></i></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    </section>
+    <section class="result-column" aria-label="Results">
+    <div class="result-hero">
+      <div class="label" data-en="Your PDF" data-ko="내 PDF">Your PDF</div>
+      <div class="big" id="resultTitle" data-en="No PDF yet" data-ko="아직 PDF 없음">No PDF yet</div>
+      <div class="sub" id="resultSub" data-en="Add images and press Create PDF. The file is built on your device." data-ko="이미지를 추가하고 PDF 만들기를 누르세요. 파일은 기기에서 만들어집니다.">Add images and press Create PDF.</div>
+      <div class="actions-row">
+        <button class="btn btn-success" id="downloadBtn" type="button" disabled data-en="Download PDF" data-ko="PDF 다운로드">Download PDF</button>
+      </div>
+    </div>
+    <div class="stat-grid">
+      <div class="stat"><div class="label" data-en="Images" data-ko="이미지">Images</div><div class="value" id="statImages">0</div><div class="note" data-en="In page order" data-ko="페이지 순서대로">In page order</div></div>
+      <div class="stat"><div class="label" data-en="Pages" data-ko="페이지">Pages</div><div class="value" id="statPages">0</div><div class="note" data-en="One image per page" data-ko="이미지당 1페이지">One image per page</div></div>
+      <div class="stat"><div class="label" data-en="PDF size" data-ko="PDF 크기">PDF size</div><div class="value" id="statSize">—</div><div class="note" data-en="Built locally" data-ko="로컬 빌드">Built locally</div></div>
+    </div>
+    <div class="table-card">
+      <div class="table-head">
+        <div>
+          <h3 data-en="What this tool guarantees" data-ko="이 도구의 원칙">What this tool guarantees</h3>
+          <p class="table-sub" data-en="Everything below is enforced by how the app is built." data-ko="아래 사항은 앱 구조상 그대로 지켜집니다.">Everything below is enforced by how the app is built.</p>
+        </div>
+      </div>
+      <ul class="feature-list">
+        <li data-en="0% server upload — images are never transmitted" data-ko="서버 업로드 0% — 이미지가 전송되지 않습니다">0% server upload — images are never transmitted</li>
+        <li data-en="No watermark, no branding, no page footer" data-ko="워터마크·브랜드·페이지 표시 없음">No watermark, no branding, no page footer</li>
+        <li data-en="Unlimited images and unlimited conversions" data-ko="이미지 개수·변환 횟수 무제한">Unlimited images and unlimited conversions</li>
+        <li data-en="No sign-up, no email, no cookies for this tool" data-ko="가입·이메일·도구용 쿠키 없음">No sign-up, no email, no cookies for this tool</li>
+      </ul>
+    </div>
+    </section>
+  </div>
+
+  <section class="guide">
+    <div class="guide-grid">
+      <article class="prose">
+        <div class="i18n-en"><h2>How to combine images into one PDF — entirely on your device</h2>
+<p>Sentences, receipts, handwritten notes, ID scans and photographed forms usually arrive as loose photos. For printing, emailing or submitting them to an office, a single PDF is far easier to handle than ten separate image files. This converter turns a batch of JPG, PNG or WebP images into one clean PDF in seconds, without sending anything to a server.</p>
+<h3>Step by step</h3>
+<ol>
+<li><strong>Add your images.</strong> Drag files onto the box or click it to browse. You can add as many as you like — there is no file-count limit.</li>
+<li><strong>Arrange the page order.</strong> Drag any card up or down, or use the ↑ and ↓ buttons. The first card becomes page 1.</li>
+<li><strong>Pick page settings.</strong> Choose A4, US Letter or Fit to image, an orientation (Auto rotates landscape photos to fill the page), and a margin from none to 30 mm.</li>
+<li><strong>Create the PDF.</strong> The PDF is generated in your browser and downloaded immediately. A download button stays on screen so you can save it again.</li>
+</ol>
+<h3>Quality and file size</h3>
+<p>JPG and PNG files are embedded into the PDF as they are — no recompression, no generation loss. WebP, GIF and BMP images are first drawn onto a canvas and encoded once as high-quality JPEG (92%) so they can be embedded. When you pick A4 or Letter, each image is scaled proportionally to fit inside the margins and centred on the page, so nothing is stretched or cropped. Fit to image creates a page whose size equals the image's pixel dimensions in PDF points, with the selected margin added around it.</p>
+<h3>Good to know</h3>
+<p>Because everything happens on your device, the practical limit is your available memory: a few hundred phone photos will work on a desktop, while older phones are happiest with 10–30 images at a time. Transparent PNG backgrounds are preserved on the page. For scanned documents, A4 with a small 10 mm margin gives consistent, printer-friendly pages. For the smallest PDF, use JPG source images rather than PNG; for text-heavy scans, PNG keeps small letters sharper. If you start with iPhone HEIC photos, convert them on the HEIC to JPG page first, save the JPGs, then come back here to build the PDF — both steps stay on your device.</p></div><div class="i18n-ko"><h2>이미지 여러 장을 하나의 PDF로 — 전부 기기 안에서</h2>
+<p>영수증, 메모, 신분증 스캔본, 서류 사진은 보통 흩어진 사진 파일로 들어옵니다. 인쇄하거나 이메일로 보내거나 제출해야 할 때는 이미지 파일 열 개보다 PDF 하나가 훨씬 편합니다. 이 변환기는 JPG·PNG·WebP 이미지를 서버 전송 없이 몇 초 만에 하나의 깔끔한 PDF로 묶어 줍니다.</p>
+<h3>사용 순서</h3>
+<ol>
+<li><strong>이미지 추가.</strong> 파일을 상자에 끌어다 놓거나 상자를 클릭해 선택하세요. 파일 개수 제한은 없습니다.</li>
+<li><strong>페이지 순서 정리.</strong> 카드를 위아래로 끌거나 ↑·↓ 버튼을 누르세요. 첫 번째 카드가 1페이지가 됩니다.</li>
+<li><strong>페이지 설정.</strong> A4, US Letter, 이미지에 맞춤 중 선택하고, 방향(자동은 가로 사진을 회전해 페이지에 채웁니다)과 여백(없음~30 mm)을 고르세요.</li>
+<li><strong>PDF 만들기.</strong> 브라우저에서 PDF가 생성되어 즉시 다운로드됩니다. 화면의 다운로드 버튼으로 다시 저장할 수도 있습니다.</li>
+</ol>
+<h3>화질과 파일 크기</h3>
+<p>JPG와 PNG는 재압축 없이 그대로 PDF에 들어가 화질 손실이 없습니다. WebP·GIF·BMP는 먼저 캔버스에 그린 뒤 고화질 JPEG(92%)로 한 번 인코딩해 넣습니다. A4나 Letter를 고르면 각 이미지가 여백 안에 맞도록 비율을 유지한 채 확대·축소되어 가운데에 놓이므로 늘어나거나 잘리지 않습니다. '이미지에 맞춤'은 이미지의 픽셀 크기를 PDF 포인트로 삼아 페이지를 만들고, 선택한 여백을 사방에 더합니다.</p>
+<h3>알아 두면 좋은 점</h3>
+<p>모든 처리가 기기에서 이루어지므로 실질적인 한계는 여유 메모리입니다. 데스크톱에서는 휴대폰 사진 수백 장도 가능하지만, 오래된 휴대폰에서는 한 번에 10~30장 정도가 적당합니다. 투명한 PNG 배경은 페이지에서 그대로 유지됩니다. 스캔 문서는 A4에 10 mm 정도의 작은 여백을 주면 인쇄에 일관된 결과를 얻습니다. PDF 용량을 가장 작게 하려면 PNG보다 JPG 원본을 쓰고, 글자가 많은 스캔은 PNG가 작은 글씨를 더 선명하게 지킵니다. 아이폰 HEIC 사진으로 시작한다면 HEIC → JPG 페이지에서 먼저 JPG로 바꿔 저장한 뒤 여기로 돌아와 PDF를 만드세요. 두 단계 모두 기기 안에서 처리됩니다.</p></div>
+        <h2 id="faq"><span class="i18n-en">Frequently asked questions</span><span class="i18n-ko">자주 묻는 질문</span></h2>
+        <div class="faq"><details><summary><span class="i18n-en">Is this JPG to PDF converter really free and unlimited?</span><span class="i18n-ko">이 JPG → PDF 변환기는 정말 무료이고 무제한인가요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Yes. You can convert as many images as you like, as many times as you like, with no account, no watermark and no daily quota. The image-to-PDF work happens on your own device.</p></div><div class="i18n-ko"><p>네. 계정, 워터마크, 일일 할당량 없이 원하는 만큼 여러 번 변환할 수 있습니다. 이미지-PDF 변환은 기기에서 직접 처리됩니다.</p></div></div></details><details><summary><span class="i18n-en">Are my images uploaded to a server?</span><span class="i18n-ko">이미지가 서버로 업로드되나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>No. The images are read with your browser's File API, embedded into a PDF with the pdf-lib library, and saved directly from the page. No file data is sent to JY File Tools or anyone else.</p></div><div class="i18n-ko"><p>아니요. 브라우저의 File API로 이미지를 읽고, pdf-lib 라이브러리로 PDF에 넣어 페이지에서 바로 저장합니다. 어떤 파일 데이터도 JY File Tools나 외부로 전송되지 않습니다.</p></div></div></details><details><summary><span class="i18n-en">How do I reorder or rotate the pages before creating the PDF?</span><span class="i18n-ko">PDF를 만들기 전에 페이지 순서를 바꾸려면?</span></summary><div class="faq-a"><div class="i18n-en"><p>Drag any image card up or down in the list, or use the ↑ and ↓ buttons on each card. The order shown in the list is the exact page order of the generated PDF.</p></div><div class="i18n-ko"><p>목록에서 이미지 카드를 위아래로 끌어다 놓거나 카드의 ↑·↓ 버튼을 누르세요. 목록에 보이는 순서가 생성되는 PDF의 페이지 순서와 정확히 같습니다.</p></div></div></details><details><summary><span class="i18n-en">Which page size should I choose?</span><span class="i18n-ko">어떤 페이지 크기를 골라야 하나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Choose A4 or US Letter for printing and official documents — the page orientation is picked automatically from each image's shape. Choose Fit to image when you want the PDF page to match the photo exactly, with no white borders.</p></div><div class="i18n-ko"><p>인쇄·공식 제출용은 A4 또는 US Letter를 고르세요. 각 이미지의 모양에 따라 가로/세로 방향이 자동으로 정해집니다. 사진과 똑같은 페이지(여백 없는) 크기를 원하면 '이미지에 맞춤'을 고르세요.</p></div></div></details><details><summary><span class="i18n-en">What image formats can I put into the PDF?</span><span class="i18n-ko">어떤 이미지 형식을 PDF에 넣을 수 있나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>JPG, PNG and WebP are supported directly. JPG and PNG files are embedded as-is, while WebP, GIF and BMP images are first converted to high-quality JPEG inside your browser. HEIC photos should be converted on the HEIC to JPG page first.</p></div><div class="i18n-ko"><p>JPG, PNG, WebP를 바로 지원합니다. JPG와 PNG는 원본 그대로 들어가고, WebP·GIF·BMP는 브라우저 안에서 고화질 JPEG로 한 번 변환됩니다. HEIC 사진은 먼저 HEIC → JPG 페이지에서 변환하세요.</p></div></div></details><details><summary><span class="i18n-en">Does the converter reduce my image quality?</span><span class="i18n-ko">변환 과정에서 화질이 떨어지나요?</span></summary><div class="faq-a"><div class="i18n-en"><p>Not for JPG and PNG: the original image data is embedded in the PDF without recompression. WebP or other formats are re-encoded once at 92% JPEG quality, which is visually lossless for most photos.</p></div><div class="i18n-ko"><p>JPG와 PNG는 원본 데이터가 재압축 없이 그대로 들어가므로 화질 손실이 없습니다. WebP 등 다른 형식은 JPEG 화질 92%로 한 번 재인코딩되며, 일반 사진에서는 육안으로 차이를 느끼기 어렵습니다.</p></div></div></details></div>
+        <div class="disclaimer"><div class="i18n-en"><strong>Privacy note:</strong> This tool runs entirely in your browser. Files you select are read locally and are never uploaded, stored, or shared by JY File Tools. Close the tab to clear everything from memory.</div><div class="i18n-ko"><strong>개인정보 안내:</strong> 이 도구는 전적으로 브라우저에서 실행됩니다. 선택한 파일은 로컬에서만 읽히며 JY File Tools가 업로드·저장·공유하지 않습니다. 탭을 닫으면 메모리에서 모두 지워집니다.</div></div>
+      </article>
+      <aside class="guide-aside">
+        
+<div class="aside-card dark">
+  <h3 data-en="Zero upload by design" data-ko="설계부터 업로드 0">Zero upload by design</h3>
+  <p data-en="Images are embedded into the PDF in your browser with pdf-lib. Nothing is sent anywhere — safe for ID documents, receipts and contracts." data-ko="이미지는 pdf-lib로 브라우저 안에서 PDF에 들어갑니다. 어디로도 전송되지 않아 신분증·영수증·계약서에도 안전합니다."></p>
+</div>
+<div class="aside-card">
+  <h3 data-en="Good combinations" data-ko="잘 어울리는 작업">Good combinations</h3>
+  <ul>
+    <li data-en="Scanned documents → A4 + 10 mm margin" data-ko="스캔 문서 → A4 + 10 mm 여백">Scanned documents → A4 + 10 mm margin</li>
+    <li data-en="Screenshots → Fit to image" data-ko="스크린샷 → 이미지에 맞춤">Screenshots → Fit to image</li>
+    <li data-en="Phone photos → Auto orientation + A4" data-ko="휴대폰 사진 → 자동 방향 + A4">Phone photos → Auto orientation + A4</li>
+  </ul>
+</div>
+<div class="aside-card">
+  <h3 data-en="Other tools" data-ko="다른 도구">Other tools</h3>
+  <ul>
+    <li><a href="./pdf-to-jpg.html">PDF to JPG</a></li>
+    <li><a href="./heic-to-jpg.html">HEIC to JPG</a></li>
+    <li><a href="./image-converter.html">Image converter</a></li>
+    <li><a href="./screen-recorder.html">Screen recorder</a></li>
+  </ul>
+</div>
+      </aside>
+    </div>
+  </section>
+</main>
+<script src="./vendor/pdf-lib.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var PDFDocument = window.PDFLib.PDFDocument;
+  var items = [];
+  var pdfBlob = null;
+  var busy = false;
+  var dragId = null;
+  var PAGE = { a4: [595.28, 841.89], letter: [612, 792] };
+
+  function setStatus(msg, cls) {
+    var el = $('status');
+    el.textContent = msg || '';
+    el.className = 'status' + (cls ? ' ' + cls : '');
+  }
+  function setProgress(p) {
+    var bar = $('progress');
+    if (p == null || p < 0) { bar.classList.remove('show'); return; }
+    bar.classList.add('show');
+    bar.firstElementChild.style.width = Math.max(0, Math.min(100, p)) + '%';
+  }
+  function resetResult() {
+    pdfBlob = null;
+    $('downloadBtn').disabled = true;
+    $('resultTitle').textContent = T('No PDF yet', '아직 PDF 없음');
+    $('resultSub').textContent = T('Add images and press Create PDF. The file is built on your device.',
+      '이미지를 추가하고 PDF 만들기를 누르세요. 파일은 기기에서 만들어집니다.');
+    $('statSize').textContent = '—';
+  }
+  function renderList() {
+    var list = $('fileList');
+    list.innerHTML = '';
+    $('fileCount').textContent = String(items.length);
+    $('statImages').textContent = String(items.length);
+    $('statPages').textContent = String(items.length);
+    $('convertBtn').disabled = items.length === 0 || busy;
+    $('emptyHint').style.display = items.length ? 'none' : '';
+    items.forEach(function (it, i) {
+      var row = document.createElement('div');
+      row.className = 'file-item';
+      row.draggable = true;
+      row.dataset.id = it.id;
+      var img = document.createElement('img');
+      img.className = 'thumb';
+      img.src = it.url;
+      img.alt = '';
+      var meta = document.createElement('div');
+      meta.className = 'f-meta';
+      var nm = document.createElement('div');
+      nm.className = 'f-name';
+      nm.textContent = it.file.name;
+      nm.title = it.file.name;
+      var sz = document.createElement('div');
+      sz.className = 'f-size';
+      sz.textContent = T('Page ', '페이지 ') + (i + 1) + ' · ' + JY.formatBytes(it.file.size);
+      meta.appendChild(nm); meta.appendChild(sz);
+      var acts = document.createElement('div');
+      acts.className = 'f-actions';
+      [['up', '↑', T('Move up', '위로'), i === 0],
+       ['down', '↓', T('Move down', '아래로'), i === items.length - 1],
+       ['remove', '✕', T('Remove', '삭제'), false]].forEach(function (b) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'icon-btn' + (b[0] === 'remove' ? ' danger' : '');
+        btn.dataset.act = b[0];
+        btn.textContent = b[1];
+        btn.setAttribute('aria-label', b[2]);
+        btn.title = b[2];
+        btn.disabled = b[3];
+        acts.appendChild(btn);
+      });
+      row.appendChild(img); row.appendChild(meta); row.appendChild(acts);
+      list.appendChild(row);
+    });
+  }
+  function addFiles(fileList) {
+    if (busy) return;
+    var files = Array.prototype.slice.call(fileList || []);
+    if (!files.length) return;
+    var skipped = [];
+    files.forEach(function (f) {
+      if (/\.(heic|heif)$/i.test(f.name) || /heic|heif/i.test(f.type)) { skipped.push(f.name); return; }
+      if (!/^image\//.test(f.type) && !/\.(jpe?g|png|webp|gif|bmp)$/i.test(f.name)) { skipped.push(f.name); return; }
+      items.push({ id: JY.uid(), file: f, url: URL.createObjectURL(f) });
+    });
+    renderList();
+    resetResult();
+    if (skipped.length) {
+      setStatus(T('Skipped ' + skipped.length + ' unsupported file(s). HEIC photos: convert them on the HEIC to JPG page first.',
+        '지원하지 않는 파일 ' + skipped.length + '개를 건너뛰었습니다. HEIC 사진은 HEIC → JPG 페이지에서 먼저 변환하세요.'), 'err');
+    } else {
+      setStatus(T(items.length + ' image(s) ready — they never leave this device.', '이미지 ' + items.length + '개 준비됨 — 기기를 떠나지 않습니다.'), 'ok');
+    }
+  }
+  function removeItem(id) {
+    var idx = items.findIndex(function (x) { return x.id === id; });
+    if (idx < 0) return;
+    URL.revokeObjectURL(items[idx].url);
+    items.splice(idx, 1);
+    renderList(); resetResult();
+  }
+  function moveItem(id, dir) {
+    var idx = items.findIndex(function (x) { return x.id === id; });
+    var to = idx + dir;
+    if (idx < 0 || to < 0 || to >= items.length) return;
+    var tmp = items[idx]; items[idx] = items[to]; items[to] = tmp;
+    renderList(); resetResult();
+  }
+
+  $('dropZone').addEventListener('click', function () { $('fileInput').click(); });
+  $('dropZone').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('fileInput').click(); }
+  });
+  $('fileInput').addEventListener('change', function (e) { addFiles(e.target.files); e.target.value = ''; });
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    $('dropZone').addEventListener(ev, function (e) { e.preventDefault(); $('dropZone').classList.add('dragover'); });
+  });
+  ['dragleave', 'drop'].forEach(function (ev) {
+    $('dropZone').addEventListener(ev, function (e) { e.preventDefault(); $('dropZone').classList.remove('dragover'); });
+  });
+  $('dropZone').addEventListener('drop', function (e) {
+    if (e.dataTransfer && e.dataTransfer.files) addFiles(e.dataTransfer.files);
+  });
+  $('fileList').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-act]');
+    if (!btn) return;
+    var row = btn.closest('.file-item');
+    var id = row.dataset.id;
+    if (btn.dataset.act === 'remove') removeItem(id);
+    else if (btn.dataset.act === 'up') moveItem(id, -1);
+    else if (btn.dataset.act === 'down') moveItem(id, 1);
+  });
+  $('fileList').addEventListener('dragstart', function (e) {
+    var row = e.target.closest('.file-item');
+    if (!row) return;
+    dragId = row.dataset.id;
+    row.classList.add('dragging');
+    try { e.dataTransfer.setData('text/plain', dragId); e.dataTransfer.effectAllowed = 'move'; } catch (err) {}
+  });
+  $('fileList').addEventListener('dragend', function (e) {
+    var row = e.target.closest('.file-item');
+    if (row) row.classList.remove('dragging');
+    Array.prototype.forEach.call($('fileList').querySelectorAll('.drag-over'), function (r) { r.classList.remove('drag-over'); });
+    dragId = null;
+  });
+  $('fileList').addEventListener('dragover', function (e) {
+    var row = e.target.closest('.file-item');
+    if (!row || !dragId) return;
+    e.preventDefault();
+    Array.prototype.forEach.call($('fileList').querySelectorAll('.drag-over'), function (r) { if (r !== row) r.classList.remove('drag-over'); });
+    if (row.dataset.id !== dragId) row.classList.add('drag-over');
+  });
+  $('fileList').addEventListener('drop', function (e) {
+    var row = e.target.closest('.file-item');
+    if (!row || !dragId) return;
+    e.preventDefault();
+    var toId = row.dataset.id;
+    if (toId === dragId) return;
+    var from = items.findIndex(function (x) { return x.id === dragId; });
+    var to = items.findIndex(function (x) { return x.id === toId; });
+    var moved = items.splice(from, 1)[0];
+    items.splice(to, 0, moved);
+    dragId = null;
+    renderList(); resetResult();
+  });
+
+  $('clearBtn').addEventListener('click', function () {
+    if (busy) return;
+    items.forEach(function (it) { URL.revokeObjectURL(it.url); });
+    items = [];
+    renderList(); resetResult(); setStatus(''); setProgress(null);
+  });
+
+  function loadCanvasJpeg(file) {
+    return new Promise(function (resolve, reject) {
+      var img = new Image();
+      img.onload = function () {
+        var c = document.createElement('canvas');
+        c.width = img.naturalWidth; c.height = img.naturalHeight;
+        var ctx = c.getContext('2d');
+        ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, c.width, c.height);
+        ctx.drawImage(img, 0, 0);
+        c.toBlob(function (b) { b ? resolve(b) : reject(new Error('toBlob failed')); }, 'image/jpeg', 0.92);
+      };
+      img.onerror = function () { reject(new Error('decode failed')); };
+      img.src = URL.createObjectURL(file);
+    });
+  }
+
+  async function embedOne(pdfDoc, file) {
+    var isJpg = /^image\/jpe?g$/i.test(file.type) || /\.jpe?g$/i.test(file.name);
+    var isPng = file.type === 'image/png' || /\.png$/i.test(file.name);
+    if (isJpg) {
+      var jb = new Uint8Array(await file.arrayBuffer());
+      return await pdfDoc.embedJpg(jb);
+    }
+    if (isPng) {
+      var pb = new Uint8Array(await file.arrayBuffer());
+      return await pdfDoc.embedPng(pb);
+    }
+    var blob = await loadCanvasJpeg(file);
+    var wb = new Uint8Array(await blob.arrayBuffer());
+    return await pdfDoc.embedJpg(wb);
+  }
+
+  $('convertBtn').addEventListener('click', async function () {
+    if (busy || !items.length) return;
+    busy = true;
+    $('convertBtn').disabled = true;
+    $('clearBtn').disabled = true;
+    resetResult();
+    setProgress(2);
+    setStatus(T('Building PDF in your browser…', '브라우저에서 PDF를 만드는 중…'));
+    try {
+      var pdfDoc = await PDFDocument.create();
+      pdfDoc.setProducer('JY File Tools (on-device)');
+      pdfDoc.setCreator('JY File Tools');
+      var size = $('pageSize').value;
+      var orient = $('orientation').value;
+      var margin = parseFloat($('margin').value) * 72 / 25.4;
+      for (var i = 0; i < items.length; i++) {
+        setStatus(T('Adding image ' + (i + 1) + ' of ' + items.length + '…', '이미지 ' + (i + 1) + ' / ' + items.length + ' 추가 중…'));
+        var img = await embedOne(pdfDoc, items[i].file);
+        var pw, ph;
+        if (size === 'fit') {
+          pw = img.width + margin * 2;
+          ph = img.height + margin * 2;
+        } else {
+          var dims = PAGE[size] || PAGE.a4;
+          var w = dims[0], h = dims[1];
+          var landscape = orient === 'landscape' || (orient === 'auto' && img.width > img.height);
+          if (landscape) { pw = h; ph = w; } else { pw = w; ph = h; }
+        }
+        var page = pdfDoc.addPage([pw, ph]);
+        var cw = Math.max(1, pw - margin * 2), ch = Math.max(1, ph - margin * 2);
+        var scale = Math.min(cw / img.width, ch / img.height);
+        var dw = img.width * scale, dh = img.height * scale;
+        page.drawImage(img, { x: (pw - dw) / 2, y: (ph - dh) / 2, width: dw, height: dh });
+        setProgress(5 + Math.round(((i + 1) / items.length) * 80));
+      }
+      setStatus(T('Saving PDF…', 'PDF 저장 중…'));
+      var out = await pdfDoc.save();
+      pdfBlob = new Blob([out], { type: 'application/pdf' });
+      setProgress(100);
+      var mb = JY.formatBytes(pdfBlob.size);
+      $('resultTitle').textContent = T('Your PDF is ready', 'PDF 준비 완료');
+      $('resultSub').textContent = T(items.length + ' page(s) · ' + mb + ' · generated on your device', items.length + '페이지 · ' + mb + ' · 기기에서 생성됨');
+      $('statSize').textContent = mb;
+      $('statPages').textContent = String(items.length);
+      $('downloadBtn').disabled = false;
+      setStatus(T('Done — ' + items.length + ' page PDF created without any upload.', '완료 — 업로드 없이 ' + items.length + '페이지 PDF를 만들었습니다.'), 'ok');
+      JY.downloadBlob(pdfBlob, 'jy-images-' + JY.timestamp() + '.pdf');
+    } catch (err) {
+      console.error(err);
+      setStatus(T('Could not create the PDF: ', 'PDF를 만들지 못했습니다: ') + (err && err.message ? err.message : err), 'err');
+    } finally {
+      busy = false;
+      $('convertBtn').disabled = items.length === 0;
+      $('clearBtn').disabled = false;
+      setTimeout(function () { setProgress(null); }, 600);
+    }
+  });
+
+  $('downloadBtn').addEventListener('click', function () {
+    if (pdfBlob) JY.downloadBlob(pdfBlob, 'jy-images-' + JY.timestamp() + '.pdf');
+  });
+
+  document.addEventListener('jyfile:lang', function () {
+    if (items.length) renderList();
+    if (!pdfBlob) resetResult();
+  });
+
+  renderList();
+  resetResult();
+});
+</script>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">JY</span><span>File Tools<small>by JYPLAYGAME</small></span></a>
+      <p data-en="Free on-device file tools. Your files never leave your device — 0% server upload, no daily limits, no sign-up. Operated by JYPLAYGAME." data-ko="무료 온디바이스 파일 도구. 파일은 기기를 떠나지 않습니다 — 서버 업로드 0%, 일일 제한 없음, 가입 없음. JYPLAYGAME 운영.">Free on-device file tools. Your files never leave your device — 0% server upload, no daily limits, no sign-up. Operated by JYPLAYGAME.</p>
+      <p class="small" style="margin-top:6px">More from JYPLAYGAME: <a href="https://tools.jyplaygame.com/">JY Tools</a> · <a href="https://payoff.jyplaygame.com/">JY Payoff</a></p>
+    </div>
+    <div class="footer-links">
+      <a href="./jpg-to-pdf.html" data-en="JPG → PDF" data-ko="JPG → PDF">JPG → PDF</a><a href="./pdf-to-jpg.html" data-en="PDF → JPG" data-ko="PDF → JPG">PDF → JPG</a><a href="./heic-to-jpg.html" data-en="HEIC → JPG" data-ko="HEIC → JPG">HEIC → JPG</a><a href="./image-converter.html" data-en="Image converter" data-ko="이미지 변환">Image converter</a><a href="./screen-recorder.html" data-en="Screen recorder" data-ko="화면 녹화">Screen recorder</a>
+      <a href="./about.html" data-en="About" data-ko="소개">About</a>
+      <a href="./privacy.html" data-en="Privacy" data-ko="개인정보">Privacy</a>
+      <a href="./terms.html" data-en="Terms" data-ko="이용약관">Terms</a>
+      <a href="./contact.html" data-en="Contact" data-ko="문의">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> JY File Tools · Operated by JYPLAYGAME</span>
+    <span data-en="100% client-side · No file uploads" data-ko="100% 클라이언트 처리 · 파일 업로드 없음">100% client-side · No file uploads</span>
+  </div>
+</footer>
+<script src="./assets/app.js"></script>
+</body>
+</html>
