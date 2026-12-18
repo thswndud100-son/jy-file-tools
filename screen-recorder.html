@@ -205,6 +205,7 @@
     </div>
     <div class="video-frame">
       <video id="preview" controls playsinline muted></video>
+      <div class="video-placeholder" id="videoPlaceholder" data-en="Your screen preview will appear here" data-ko="화면 미리보기가 여기에 표시됩니다">Your screen preview will appear here</div>
     </div>
     <div class="stat-grid">
       <div class="stat"><div class="label" data-en="Duration" data-ko="길이">Duration</div><div class="value" id="statDur">—</div><div class="note" data-en="Recorded time" data-ko="녹화 시간">Recorded time</div></div>
@@ -493,6 +494,7 @@ document.addEventListener('DOMContentLoaded', function () {
     $('statFormat').textContent = lastExt.toUpperCase();
     $('resultTitle').textContent = T('Recording…', '녹화 중…');
     $('resultSub').textContent = T('You can pause or stop at any time. Close the share bar in the browser to finish too.', '언제든 일시정지·정지할 수 있습니다. 브라우저의 공유 표시줄에서 중지해도 됩니다.');
+    $('videoPlaceholder').style.display = 'none';
     var v = $('preview');
     v.srcObject = displayStream;
     v.controls = false; v.muted = true;
@@ -571,6 +573,7 @@ document.addEventListener('DOMContentLoaded', function () {
     $('statDur').textContent = '—';
     $('statSize').textContent = '—';
     $('statFormat').textContent = '—';
+    $('videoPlaceholder').style.display = '';
     $('resultTitle').textContent = T('Ready to record', '녹화 준비 완료');
     $('resultSub').textContent = T('Press Start recording, choose a screen, window or tab, and record without installing anything.',
       "'녹화 시작'을 누르고 화면·창·탭을 고르세요. 설치 없이 녹화됩니다.");
