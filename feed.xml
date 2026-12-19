@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<title>File Tools</title>
+<link>https://file.jyplaygame.com/</link>
+<description>Free online file tools</description>
+<language>en</language>
+<item>
+<title>HEIC to JPG Converter — Free, No Upload | JY File Tools</title>
+<link>https://file.jyplaygame.com/heic-to-jpg.html</link>
+<guid isPermaLink="true">https://file.jyplaygame.com/heic-to-jpg.html</guid>
+<description>Convert HEIC/HEIF to JPG or PNG in unlimited batches right in your browser. Quality slider, resizing, EXIF/GPS stripped. Runs on-device — no upload, no sign-up.</description>
+</item>
+<item>
+<title>Image Converter — WebP ↔ PNG ↔ JPG | JY File Tools</title>
+<link>https://file.jyplaygame.com/image-converter.html</link>
+<guid isPermaLink="true">https://file.jyplaygame.com/image-converter.html</guid>
+<description>Batch convert WebP, PNG and JPG in your browser with quality and resize controls and EXIF/GPS stripping. Runs on-device: zero upload, unlimited, no sign-up.</description>
+</item>
+<item>
+<title>Free File Converters — No Upload, No Sign-Up | JY File Tools</title>
+<link>https://file.jyplaygame.com/</link>
+<guid isPermaLink="true">https://file.jyplaygame.com/</guid>
+<description>Convert JPG to PDF, PDF to JPG, HEIC to JPG, WebP/PNG/JPG and record your screen in your browser — free, unlimited, no watermark. Files never leave your device.</description>
+</item>
+<item>
+<title>JPG to PDF Converter — Free, No Upload | JY File Tools</title>
+<link>https://file.jyplaygame.com/jpg-to-pdf.html</link>
+<guid isPermaLink="true">https://file.jyplaygame.com/jpg-to-pdf.html</guid>
+<description>Convert JPG, PNG and WebP images to PDF in your browser. Reorder pages, choose A4/Letter/Fit, add margins. on-device: no upload, no sign-up, no limits.</description>
+</item>
+<item>
+<title>PDF to JPG Converter — Free, No Upload | JY File Tools</title>
+<link>https://file.jyplaygame.com/pdf-to-jpg.html</link>
+<guid isPermaLink="true">https://file.jyplaygame.com/pdf-to-jpg.html</guid>
+<description>Convert PDF pages to JPG or PNG in your browser. Choose page range, 1x–3x scale (72–216 DPI), download individually or as ZIP. No upload.</description>
+</item>
+<item>
+<title>Free Screen Recorder — No Install, No Watermark | JY File Tools</title>
+<link>https://file.jyplaygame.com/screen-recorder.html</link>
+<guid isPermaLink="true">https://file.jyplaygame.com/screen-recorder.html</guid>
+<description>Record your screen, window or tab with mic and system audio in the browser. No install, no watermark, no time limit. Download WebM or MP4.</description>
+</item>
+</channel>
+</rss>
