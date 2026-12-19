@@ -85,3 +85,15 @@
     });
   });
 })();
+
+/* Cloudflare Web Analytics (무료 방문자 통계) */
+(function () {
+  try {
+    if (document.querySelector('script[data-cf-beacon]')) return;
+    var s = document.createElement('script');
+    s.type = 'module';
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', JSON.stringify({ token: '37f51f7994674298b4d6caf386636489' }));
+    document.head.appendChild(s);
+  } catch (e) {}
+})();
