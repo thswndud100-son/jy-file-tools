@@ -459,7 +459,13 @@ document.addEventListener('DOMContentLoaded', function () {
     if (src.close) src.close(); else if (src.close) src.close();
     var blob = await new Promise(function (resolve) { c.toBlob(resolve, target, target === 'image/png' ? undefined : q); });
     if (!blob) throw new Error(T('Could not encode image', '이미지를 인코딩하지 못했습니다'));
-    if (target === 'image/webp' && blob.type !== 'image/webp') throw new Error(T('WebP encoding is not supported by this browser.', '이 브라우저는 WebP 인코딩을 지원하지 않습니다.'));
+    if (target === 'image/webp' && blob.type !== 'image/webp') {
+      // Safari cannot encode WebP: fall back to JPG on a white background
+      ctx.globalCompositeOperation = 'destination-over';
+      ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h);
+      blob = await new Promise(function (resolve) { c.toBlob(resolve, 'image/jpeg', q); });
+      if (!blob) throw new Error(T('Could not encode image', '이미지를 인코딩하지 못했습니다'));
+    }
     if (target === 'image/jpeg' && !strip && /^image\/jpe?g$/i.test(file.type)) blob = await keepExif(file, blob);
     c.width = 0; c.height = 0;
     return { blob: blob, w: w, h: h };
@@ -520,14 +526,18 @@ document.addEventListener('DOMContentLoaded', function () {
     var ext = EXT[target] || '.img';
     var grid = $('resultGrid');
     grid.innerHTML = '';
-    var totalIn = 0, totalOut = 0, okCount = 0, failCount = 0;
+    var totalIn = 0, totalOut = 0, okCount = 0, failCount = 0, usedFallback = false;
     setProgress(2);
     for (var i = 0; i < files.length; i++) {
       setStatus(T('Converting ' + (i + 1) + ' of ' + files.length + '…', files.length + '개 중 ' + (i + 1) + '개 변환 중…'));
       try {
         var res = await convertOne(files[i]);
         totalIn += files[i].size; totalOut += res.blob.size; okCount++;
-        var fname = (JY.baseName(files[i].name) || 'image') + ext;
+        var outExt = EXT[res.blob.type] || ext;
+        if (outExt !== ext) usedFallback = true;
+        var base = JY.baseName(files[i].name) || 'image';
+        var fname = base + outExt, n = 2;
+        while (results.some(function (r) { return r.name === fname; })) { fname = base + '-' + (n++) + outExt; }
         var item = { blob: res.blob, name: fname, url: URL.createObjectURL(res.blob) };
         var idx = results.length; results.push(item);
         var pct = files[i].size ? Math.round((1 - res.blob.size / files[i].size) * 100) : 0;
@@ -559,8 +569,8 @@ document.addEventListener('DOMContentLoaded', function () {
     $('statSaved').textContent = okCount ? (saved >= 0 ? '-' + saved + '%' : '+' + (-saved) + '%') : '—';
     $('zipBtn').disabled = okCount === 0;
     $('resultTitle').textContent = okCount ? T(okCount + ' image(s) ready', okCount + '개 이미지 준비 완료') : T('Nothing converted', '변환된 항목 없음');
-    $('resultSub').textContent = okCount ? T(okCount + ' converted to ' + target.replace('image/', '').toUpperCase() + ' · ' + JY.formatBytes(totalOut) + ' total · on your device',
-      okCount + '개를 ' + target.replace('image/', '').toUpperCase() + '로 변환 · 전체 ' + JY.formatBytes(totalOut) + ' · 기기에서 처리') : '';
+    $('resultSub').textContent = okCount ? T(okCount + ' converted to ' + (usedFallback ? 'JPG (this browser cannot save WebP)' : target.replace('image/', '').toUpperCase()) + ' · ' + JY.formatBytes(totalOut) + ' total · on your device',
+      okCount + '개를 ' + (usedFallback ? 'JPG(이 브라우저는 WebP 저장 불가)' : target.replace('image/', '').toUpperCase()) + '로 변환 · 전체 ' + JY.formatBytes(totalOut) + ' · 기기에서 처리') : '';
     if (failCount) setStatus(T('Done — ' + okCount + ' converted, ' + failCount + ' failed. Nothing was uploaded.', '완료 — ' + okCount + '개 변환, ' + failCount + '개 실패. 업로드 없음.'), failCount && !okCount ? 'err' : 'ok');
     else setStatus(T('Done — ' + okCount + ' image(s) converted on your device without any upload.', '완료 — 이미지 ' + okCount + '개를 업로드 없이 기기에서 변환했습니다.'), 'ok');
     setProgress(100);
