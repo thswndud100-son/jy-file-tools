@@ -490,12 +490,53 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  // Removes EXIF/GPS, XMP, IPTC and comments without touching the pixels.
+  // Returns null when the photo must be redrawn (rotated by EXIF, or unusual structure).
+  function cleanJpeg(b) {
+    if (b.length < 4 || b[0] !== 0xFF || b[1] !== 0xD8) return null;
+    var parts = [b.subarray(0, 2)], off = 2;
+    while (off + 4 <= b.length) {
+      if (b[off] !== 0xFF) return null;
+      var m = b[off + 1];
+      if (m === 0xFF) { off++; continue; }
+      var end = off + 2 + ((b[off + 2] << 8) | b[off + 3]);
+      if (end < off + 4 || end > b.length) return null;
+      if (m === 0xE1 && exifOrientation(b, off + 4, end) > 1) return null;
+      var icc = m === 0xE2 && b[off + 4] === 0x49 && b[off + 5] === 0x43 && b[off + 6] === 0x43;
+      var drop = m === 0xFE || (m >= 0xE1 && m <= 0xEF && m !== 0xEE && !icc);
+      if (!drop) parts.push(b.subarray(off, end));
+      off = end;
+      if (m === 0xDA) {
+        // Copy scan data up to the end marker, so nothing hidden after it is kept.
+        var e = off;
+        while (e + 1 < b.length && !(b[e] === 0xFF && b[e + 1] === 0xD9)) e++;
+        if (e + 1 >= b.length) return null;
+        parts.push(b.subarray(off, e + 2));
+        var n = parts.reduce(function (t, x) { return t + x.length; }, 0), out = new Uint8Array(n), o = 0;
+        parts.forEach(function (x) { out.set(x, o); o += x.length; });
+        return out;
+      }
+    }
+    return null;
+  }
+  function exifOrientation(b, s, end) {
+    if (end - s < 14 || String.fromCharCode(b[s], b[s + 1], b[s + 2], b[s + 3]) !== 'Exif') return 1;
+    var d = new DataView(b.buffer, b.byteOffset + s + 6, end - s - 6), le = d.getUint16(0) === 0x4949;
+    try {
+      var i = d.getUint32(4, le), n = d.getUint16(i, le);
+      for (var k = 0; k < n; k++) if (d.getUint16(i + 2 + k * 12, le) === 0x0112) return d.getUint16(i + 10 + k * 12, le);
+    } catch (err) {}
+    return 1;
+  }
+
   async function embedOne(pdfDoc, file) {
     var isJpg = /^image\/jpe?g$/i.test(file.type) || /\.jpe?g$/i.test(file.name);
     var isPng = file.type === 'image/png' || /\.png$/i.test(file.name);
     if (isJpg) {
-      var jb = new Uint8Array(await file.arrayBuffer());
-      return await pdfDoc.embedJpg(jb);
+      var clean = cleanJpeg(new Uint8Array(await file.arrayBuffer()));
+      if (clean) return await pdfDoc.embedJpg(clean);
+      var rb = await loadCanvasJpeg(file);
+      return await pdfDoc.embedJpg(new Uint8Array(await rb.arrayBuffer()));
     }
     if (isPng) {
       var pb = new Uint8Array(await file.arrayBuffer());
